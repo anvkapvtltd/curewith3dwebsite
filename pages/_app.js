@@ -4,6 +4,7 @@ import '../styles/globals.css'
 import '../styles/curewith3d-home.css';
 import { useRouter } from "next/router";
 import Head from "next/head";
+import Script from "next/script";
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter();
@@ -16,9 +17,26 @@ function MyApp({ Component, pageProps }) {
         <link rel="canonical" href={canonicalUrl} /> 
       </Head>
       <PagesTopLoader />
-    <Component {...pageProps} />
+      <Component {...pageProps} />
+      <Script
+        id="tawk-to"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: `
+            var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+            (function(){
+              var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+              s1.async=true;
+              s1.src='https://embed.tawk.to/6ab0d7a59f1b36344f6cd6d7/1k31cko2t';
+              s1.charset='UTF-8';
+              s1.setAttribute('crossorigin','*');
+              s0.parentNode.insertBefore(s1,s0);
+            })();
+          `,
+        }}
+      />
     </Layout>
   )
 }
 
-export default MyApp
+export default MyApp
