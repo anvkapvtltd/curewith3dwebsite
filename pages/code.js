@@ -403,7 +403,7 @@ export default function PatientSpecificImplants() {
 				<section className="section-lg pt-50 pb-50">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
-							<h4 className="pbmit-subtitle">Frequently Asked Questions</h4>
+							<h4 className="pbmit-subtitle">FAQs</h4>
 						</div>
 						<div className="row g-3">
 							{faqs.map((f, i) => (

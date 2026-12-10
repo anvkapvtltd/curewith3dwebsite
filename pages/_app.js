@@ -5,19 +5,24 @@ import '../styles/curewith3d-home.css';
 import { useRouter } from "next/router";
 import Head from "next/head";
 import Script from "next/script";
+// import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter();
-   const canonicalUrl =
+  const canonicalUrl =
     "https://www.curewith3d.com" +
     (router.asPath === "/" ? "" : router.asPath);
   return (
     <Layout>
-       <Head>
-        <link rel="canonical" href={canonicalUrl} /> 
+      <Head>
+        <link rel="canonical" href={canonicalUrl} />
       </Head>
       <PagesTopLoader />
       <Component {...pageProps} />
+      <Script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        strategy="afterInteractive"
+      />
       <Script
         id="tawk-to"
         strategy="afterInteractive"
@@ -39,4 +44,4 @@ function MyApp({ Component, pageProps }) {
   )
 }
 
-export default MyApp
+export default MyApp
