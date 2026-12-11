@@ -195,7 +195,7 @@ const SingleBlog = ({ posts, posts5 }) => {
 
                         {/* ================= FAQ ================= */}
                         {faqs.length > 0 && (
-                          <section className="section-lg pt-50 pb-50 pbmit-bg-color-light">
+                          <section className="section-lg pt-10 pb-50 pbmit-bg-color-light">
                             <div className="">
                               <div className="pbmit-heading-subheading animation-style2 mb-30">
                                 {/* <h4 className="">Frequently Asked Questions</h4> */}
