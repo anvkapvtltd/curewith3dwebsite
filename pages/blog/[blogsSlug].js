@@ -1,9 +1,29 @@
 import Head from "next/head"
 import Image from "next/image"
 import Link from "next/link"
-// import React from "react"
 import moment from "moment"
 import React, { useState } from "react"
+
+/* =========================
+   HTML ENTITY DECODE
+========================= */
+const decodeHtml = (html = "") => {
+  if (typeof window === "undefined") {
+    // Server par (Node.js mein DOM nahi hota) common entities manually decode
+    return html
+      .replace(/&#8217;|&#8216;|&#039;|&#39;/g, "'")
+      .replace(/&#8220;|&#8221;|&quot;/g, '"')
+      .replace(/&#8211;|&#8212;/g, "-")
+      .replace(/&#8230;/g, "...")
+      .replace(/&nbsp;|&#160;/g, " ")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&amp;/g, "&")
+  }
+  const txt = document.createElement("textarea")
+  txt.innerHTML = html
+  return txt.value
+}
 
 /* =========================
    SERVER SIDE PROPS
@@ -25,9 +45,7 @@ export async function getServerSideProps(context) {
     const recentData = await recentRes.json()
 
     if (!postData || postData.length === 0) {
-      return {
-        notFound: true,
-      }
+      return { notFound: true }
     }
 
     return {
@@ -38,10 +56,7 @@ export async function getServerSideProps(context) {
     }
   } catch (error) {
     console.log("SERVER ERROR:", error)
-
-    return {
-      notFound: true,
-    }
+    return { notFound: true }
   }
 }
 
@@ -49,7 +64,9 @@ export async function getServerSideProps(context) {
    COMPONENT
 ========================= */
 const SingleBlog = ({ posts, posts5 }) => {
-  const [openFaq, setOpenFaq] = useState(0);
+  const [openFaq, setOpenFaq] = useState(0)
+
+  const title = decodeHtml(posts?.title?.rendered || "")
 
   // WordPress meta se FAQ (Code Snippets wale meta box se save hua data)
   const faqs = (posts?.meta?.blog_faqs || []).filter(
@@ -61,8 +78,8 @@ const SingleBlog = ({ posts, posts5 }) => {
     "@graph": [
       {
         "@type": "BlogPosting",
-        headline: posts.title.rendered,
-        description: posts.yoast_head_json.description,
+        headline: title,
+        description: posts?.yoast_head_json?.description,
         image: posts?.yoast_head_json?.og_image?.[0]?.url,
         author: { "@type": "Person", name: "Nishu Negi" },
         publisher: {
@@ -73,18 +90,18 @@ const SingleBlog = ({ posts, posts5 }) => {
             url: "https://www.curewith3d.com/images/logo.svg",
           },
         },
-        datePublished: posts.date,
-        dateModified: posts.modified,
+        datePublished: posts?.date,
+        dateModified: posts?.modified,
         mainEntityOfPage: {
           "@type": "WebPage",
-          "@id": `https://www.curewith3d.com/blog/${posts.slug}`,
+          "@id": `https://www.curewith3d.com/blog/${posts?.slug}`,
         },
       },
       {
         "@type": "MedicalWebPage",
-        name: posts.title.rendered,
-        url: `https://www.curewith3d.com/blog/${posts.slug}`,
-        about: { "@type": "MedicalTherapy", name: posts.title.rendered },
+        name: title,
+        url: `https://www.curewith3d.com/blog/${posts?.slug}`,
+        about: { "@type": "MedicalTherapy", name: title },
         lastReviewed: "2026-06-18",
       },
       {
@@ -95,8 +112,8 @@ const SingleBlog = ({ posts, posts5 }) => {
           {
             "@type": "ListItem",
             position: 3,
-            name: posts.title.rendered,
-            item: `https://www.curewith3d.com/blog/${posts.slug}`,
+            name: title,
+            item: `https://www.curewith3d.com/blog/${posts?.slug}`,
           },
         ],
       },
@@ -107,10 +124,10 @@ const SingleBlog = ({ posts, posts5 }) => {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({
               "@type": "Question",
-              name: f.question,
+              name: decodeHtml(f.question),
               acceptedAnswer: {
                 "@type": "Answer",
-                text: f.answer.replace(/<[^>]*>/g, ""),
+                text: decodeHtml(f.answer.replace(/<[^>]*>/g, "")),
               },
             })),
           },
@@ -122,7 +139,7 @@ const SingleBlog = ({ posts, posts5 }) => {
   return (
     <>
       <Head>
-        <title>{posts?.title?.rendered || "Blog"} - Curewith3D</title>
+        <title>{title || "Blog"} - Curewith3D</title>
 
         <meta
           name="description"
@@ -151,7 +168,7 @@ const SingleBlog = ({ posts, posts5 }) => {
                         <div className="pbmit-featured-wrapper">
                           <Image
                             src={posts?.yoast_head_json?.og_image?.[0]?.url || "/placeholder.jpg"}
-                            alt={posts?.title?.rendered || "Blog Image"}
+                            alt={title || "Blog Image"}
                             width={1200}
                             height={630}
                             className="ajimgfull"
@@ -185,7 +202,7 @@ const SingleBlog = ({ posts, posts5 }) => {
 
                       {/* TITLE + CONTENT */}
                       <div className="pbmit-entry-content">
-                        <h1 className="bloghhh">{posts?.title?.rendered}</h1>
+                        <h1 className="bloghhh">{title}</h1>
 
                         <div
                           dangerouslySetInnerHTML={{
@@ -196,10 +213,9 @@ const SingleBlog = ({ posts, posts5 }) => {
                         {/* ================= FAQ ================= */}
                         {faqs.length > 0 && (
                           <section className="section-lg pt-10 pb-50 pbmit-bg-color-light">
-                            <div className="">
+                            <div>
                               <div className="pbmit-heading-subheading animation-style2 mb-30">
-                                {/* <h4 className="">Frequently Asked Questions</h4> */}
-                                <h4 className="">FAQs</h4>
+                                <h4>FAQs</h4>
                               </div>
                               <div className="row g-3">
                                 {faqs.map((f, i) => (
@@ -209,8 +225,10 @@ const SingleBlog = ({ posts, posts5 }) => {
                                       onClick={() => setOpenFaq(openFaq === i ? -1 : i)}
                                     >
                                       <div className="cx-faq-question">
-                                        <span>{f.question}</span>
-                                        <span className="cx-faq-toggle">{openFaq === i ? "−" : "+"}</span>
+                                        <span>{decodeHtml(f.question)}</span>
+                                        <span className="cx-faq-toggle">
+                                          {openFaq === i ? "−" : "+"}
+                                        </span>
                                       </div>
                                       {openFaq === i && (
                                         <div
@@ -225,47 +243,6 @@ const SingleBlog = ({ posts, posts5 }) => {
                             </div>
                           </section>
                         )}
-
-                        {/* FAQ SECTION */}
-                        {/* {faqs.length > 0 && (
-                          <div className="faq-area pt-20 pb-30">
-                            <div className="site-heading mb-3 ">
-                              <h2 className=" my-3 pb-20">
-                                FAQs
-                              </h2>
-                            </div>
-
-                            <div className="accordion" id="blogFaqAccordion">
-                              {faqs.map((faq, i) => (
-                                <div className="accordion-item" key={i}>
-                                  <h2 className="accordion-header" id={`blogFaqHeading${i}`}>
-                                    <button
-                                      className={`accordion-button ${i === 0 ? "" : "collapsed"}`}
-                                      type="button"
-                                      data-bs-toggle="collapse"
-                                      data-bs-target={`#blogFaqCollapse${i}`}
-                                      aria-expanded={i === 0 ? "true" : "false"}
-                                      aria-controls={`blogFaqCollapse${i}`}
-                                    >
-                                      <span><i className="far fa-question"></i></span> {faq.question}
-                                    </button>
-                                  </h2>
-                                  <div
-                                    id={`blogFaqCollapse${i}`}
-                                    className={`accordion-collapse collapse ${i === 0 ? "show" : ""}`}
-                                    aria-labelledby={`blogFaqHeading${i}`}
-                                    data-bs-parent="#blogFaqAccordion"
-                                  >
-                                    <div
-                                      className="accordion-body"
-                                      dangerouslySetInnerHTML={{ __html: faq.answer }}
-                                    />
-                                  </div>
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        )} */}
                       </div>
                     </div>
                   </div>
@@ -286,7 +263,7 @@ const SingleBlog = ({ posts, posts5 }) => {
                           <Link href={`/blog/${post.slug}`} className="recent-post-thum">
                             <Image
                               src={post?.yoast_head_json?.og_image?.[0]?.url || "/placeholder.jpg"}
-                              alt={post?.title?.rendered || "Recent Blog"}
+                              alt={decodeHtml(post?.title?.rendered) || "Recent Blog"}
                               width={150}
                               height={100}
                               className="img-fluid"
@@ -298,7 +275,7 @@ const SingleBlog = ({ posts, posts5 }) => {
                           <div className="pbmit-rpw-content">
                             <span className="pbmit-rpw-title">
                               <Link href={`/blog/${post.slug}`}>
-                                {post?.title?.rendered}
+                                {decodeHtml(post?.title?.rendered)}
                               </Link>
                             </span>
 
