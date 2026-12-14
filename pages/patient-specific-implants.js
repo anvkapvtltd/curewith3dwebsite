@@ -10,15 +10,26 @@ export default function Home() {
 	const [openFaq, setOpenFaq] = useState(0);
 
 	const faqs = [
-		{ q: "What is a patient-specific implant?", a: "A patient-specific implant is a custom-designed 3D printed implant created using a patient's imaging data to ensure an exact anatomical fit." },
+		{ q: "What is a patient-specific implant?", a: "A patient-specific implant is a custom-designed 3D-printed implant created using a patient’s imaging data to ensure an exact anatomical fit." },
 		{ q: "How long does it take to design a PSI?", a: "Design approval typically takes 10 to 15 working days after receiving high-quality imaging data." },
-		{ q: "Are 3D printed medical implants safe?", a: "Yes. When manufactured under regulated standards using biocompatible materials, 3D printed medical implants are safe and widely used in advanced surgical centers." },
-		{ q: "What materials are used?", a: "Patient-specific implants are commonly made from medical-grade titanium (Ti-6Al-4V) and PEEK (Polyether Ether Ketone). Titanium offers exceptional strength, durability, and promotes osseointegration, making it ideal for load-bearing applications. PEEK is lightweight, biocompatible, and radiolucent, allowing clear postoperative imaging while providing mechanical properties closer to natural bone." },
+		{ q: "Are 3D printed medical implants safe? ", a: "Yes. When manufactured under regulated standards using biocompatible materials, 3D printed medical implants are safe and widely used in advanced surgical centers." },
+		{ q: "What materials are used?", a: "Common materials include medical-grade titanium and PEEK, selected based on clinical requirements." },
 		{ q: "Are patient-specific implants durable?", a: "Yes. Titanium implants offer long-term durability and excellent osseointegration." },
 		{ q: "When are custom implants recommended?", a: "They are recommended in complex trauma, oncology resections, congenital deformities, and revision surgeries." },
-		{ q: "Which surgical specialties commonly use patient-specific implants?", a: "Patient-specific implants are widely used in orthopedics, neurosurgery, cranio-maxillofacial (CMF) surgery, oncology, trauma, plastic and reconstructive surgery, and revision procedures where precise anatomical reconstruction is essential." },
-		{ q: "What imaging is required to design a patient-specific implant?", a: "High-resolution CT scans are most commonly used to design patient-specific implants. In selected cases, MRI data may also be incorporated to assist with surgical planning and anatomical assessment." },
-		{ q: "Can patient-specific implants be used together with surgical guides?", a: "Yes. Patient-specific implants are often designed alongside patient-specific surgical guides and Virtual Surgical Planning (VSP) to improve implant positioning, surgical accuracy, and overall workflow efficiency." },
+		// { q: "Which surgical specialties commonly use patient-specific implants?", a: "Patient-specific implants are widely used in orthopedics, neurosurgery, cranio-maxillofacial (CMF) surgery, oncology, trauma, plastic and reconstructive surgery, and revision procedures where precise anatomical reconstruction is essential." },
+		// { q: "What imaging is required to design a patient-specific implant?", a: "High-resolution CT scans are most commonly used to design patient-specific implants. In selected cases, MRI data may also be incorporated to assist with surgical planning and anatomical assessment." },
+		// { q: "Can patient-specific implants be used together with surgical guides?", a: "Yes. Patient-specific implants are often designed alongside patient-specific surgical guides and Virtual Surgical Planning (VSP) to improve implant positioning, surgical accuracy, and overall workflow efficiency." },
+	];
+
+	const workflowSteps = [
+		{ title: "Image Acquisition", description: "We receive high-resolution CT scans in DICOM format." },
+		{ title: "3D Anatomical Segmentation", description: "Using advanced medical software, our engineers convert scan data into a detailed 3D anatomical model of the region of interest." },
+		{ title: "Virtual Surgical Planning", description: "Segment data is presented to the surgeon, based on which surgical planning, resections, alignments, and reconstruction goals are defined." },
+		{ title: "Patient-Specific Guides & Implant Design", description: "Using advanced CAD software, used for medical application, we design patient-specific guides and implant for precise osteotomy and mimic natural anatomy." },
+		{ title: "Surgeon Approval", description: "The surgeon reviews and approves the design before manufacturing of guides and implants." },
+		{ title: "Additive Manufacturing", description: "We manufacture the model, guides, and implant using precision 3D printing technologies." },
+		{ title: "Post-Processing", description: "Implants undergo surface finishing and final quality assessment checks." },
+		{ title: "Delivery & Surgical Support", description: "The implant is delivered ready for sterilization, along with surgical guides and models, if required." },
 	];
 
 
@@ -240,14 +251,77 @@ export default function Home() {
 
 										<h4 class="small-title">Personalized Precision. Better Outcomes.</h4>
 									</div>
-									<p class="pbmit-text">
+									{/* <p class="pbmit-text">
 										You want every procedure to feel well-planned, accurate, and predictable. With patient-specific implants, you move closer to that level of precision. At CureWith3D, you get implants that are engineered to fit your patient’s exact anatomy, without any compromise. Every curve, angle, and contour is crafted based on high-resolution CT/MRI data, giving you an implant that feels as natural as the body it supports. Using advanced medical imaging combined with next-gen 3D printing, we design and manufacture customized surgical implants that elevate your workflow. You gain improved alignment, better intraoperative clarity, and a smoother surgical process, helping you operate with confidence from incision to closure. From 3D dental implants and spine reconstruction systems, our implant solutions are designed to meet the most complex clinical demands, with confidence and clarity.
+									</p> */}
+									<p class="pbmit-text">
+										At Curewith3D, we design and manufacture patient-specific implants (PSIs) that match each individual's exact anatomy. Using advanced 3D printing, virtual surgical planning, and additive manufacturing technologies, our customized implants reduce surgery time, enhance surgical precision, and improve clinical outcomes.
 									</p>
 								</div>
 							</div>
 						</div>
 					</div>
 				</section>
+
+				{/* What You Gain with CureWith3D Implants: */}
+				<section className="background">
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/What-You-Gain-with-CureWith3D-Implants.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+
+											<h2 class="pbmit-title">What You Gain with CureWith3D Implants:</h2>
+											<ul class="list-group ajrt">
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Exact anatomical fit based on patient implants
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Accurate implant alignment and positioning
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Reduced intraoperative adjustments
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Greater surgical clarity and predictability
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Streamlined workflow from planning to closure
+												</li>
+
+											</ul>
+											<p>We combine engineering excellence with medical expertise to deliver implants that are not just replacements but anatomical restorations.</p>
+										</div>
+
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
 				<section className="mb-30 mt-50">
 					<div class="container pbmit-bg-color-white borderradius">
 						<div class="about-three-bg pt-30 pb-30">
@@ -260,34 +334,70 @@ export default function Home() {
 								<div class="col-md-12 col-xl-6">
 									<div class="about-three-content">
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h2 class="pbmit-title">What Are Patient-Specific Surgical Implants? </h2>
+											<h2 class="pbmit-title">What are Patient-Specific Implants? </h2>
 											<p>
-												3D surgical implants are custom-designed medical devices created using patient-specific CT/MRI scans. These implants are digitally modeled and 3D printed using biocompatible materials such as titanium and PEEK. Compared to traditional options, 3D printed medical implants offer:
+												Patient-specific implants are custom-designed 3D-printed medical implants created using a patient’s CT data. Unlike standard off-the-shelf implants, these are generally engineered to fit the patient’s unique anatomy precisely. They are manufactured in predetermined sizes and accommodate broad range of patient anatomies.
+
 											</p>
+											<h4>The process involves:</h4>
+
 											<ul class="list-group ajrt">
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Perfect anatomical fit
+													Converting DICOM imaging data into 3D anatomical models
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Shorter surgery times
+													Virtual surgical planning
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Fewer complications
+													Patient-specific implant design
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Faster healing
+													3D printing using medical-grade materials and printers
+												</li>
+												<h4>Key advantages of patient-specific implants:</h4>
+
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Exact anatomical fit
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Lower risk of implant-related complications
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Reduced operating time
+												</li>
+
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Faster patient recovery and rehabilitation
+												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Improved functional and aesthetic outcomes
 												</li>
 											</ul>
 										</div>
@@ -298,7 +408,87 @@ export default function Home() {
 						</div>
 					</div>
 				</section>
-				<section class="section-mdb pb-30 pt-30">
+
+
+				{/* Curewith3D's Workflow: From Imaging to Implantation */}
+				<section className="section-lg pt-50 pb-50">
+					<div className="container">
+						<div className="pbmit-heading-subheading text-center animation-style2 mb-10">
+							<h2 className="pbmit-title">Curewith3D&apos;s Workflow: From Imaging to Implantation</h2>
+						</div>
+						<p className="text-center mb-40">Our streamlined digital workflow ensures accuracy, transparency, and collaboration.</p>
+
+						<div className="row g-4">
+							{workflowSteps.map((step, i) => (
+								<div className="col-md-6 col-lg-3" key={i}>
+									<div className="innerbox h-100">
+										<div className="pbmit-fid-icon-wrapper">
+											<span className="pbmit-number">{String(i + 1).padStart(2, "0")}</span>
+										</div>
+										<h5>{step.title}</h5>
+										<p>{step.description}</p>
+									</div>
+								</div>
+							))}
+						</div>
+						<p className="text-center mt-30"><strong>This collaborative digital ecosystem reduces uncertainty and enhances surgical confidence.</strong></p>
+					</div>
+				</section>
+
+
+				{/* Advanced Technology & Materials */}
+				<section className="background2">
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+								<div class="col-md-12 col-xl-6">
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+											<h2>Advanced Technology & Materials</h2>
+											<p className="text-justify">
+												At Curewith3D, we use cutting-edge medical engineering technologies.
+											</p>
+											<h3 className="mt-20 mb-15">Materials</h3>
+											<div className="row g-2">
+												<div className="col-12">
+													<div className="pbmit-bg-color-white border rounded p-3">
+														<h5 className="mb-1">Medical-grade Titanium (Ti-6Al-4V)</h5>
+														<p className="mb-0">Exceptional strength, promotes osseointegration, and is ideal for load-bearing areas.</p>
+													</div>
+												</div>
+												<div className="col-12">
+													<div className="pbmit-bg-color-white border rounded p-3">
+														<h5 className="mb-1">PEEK (Polyether Ether Ketone)</h5>
+														<p className="mb-0">Lightweight and radiolucent, with an elastic modulus closer to bone.</p>
+													</div>
+												</div>
+												<div className="col-12">
+													<div className="pbmit-bg-color-white border rounded p-3">
+														<h5 className="mb-1">PEKK (Poly Ether Ketone Ketone)</h5>
+														<p className="mb-0">Lightweight and highly durable.</p>
+													</div>
+												</div>
+											</div>
+											<p className="mt-20 mb-0">
+												<strong>Every implant undergoes structural validation before approval.</strong>
+											</p>
+										</div>
+
+									</div>
+								</div>
+
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/Advanced-Technology-&-Materials.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				{/* <section class="section-mdb pb-30 pt-30">
 					<div class="container-fluid">
 						<div class="swiper-slider marquee">
 							<Marquee>
@@ -329,7 +519,7 @@ export default function Home() {
 							</Marquee>
 						</div>
 					</div>
-				</section>
+				</section> */}
 
 				<section class="site-content service-details pb-10 pt-10">
 					<div class="container">
@@ -341,8 +531,9 @@ export default function Home() {
 											<div class="row align-items-center servicepage">
 												<div class="col-md-12 col-xl-12 text-center">
 													<div class="pbmit-heading">
-														<h3 class="pbmit-title">Patient Specific Orthopedic Implants</h3>
+														<h3 class="pbmit-title">Patient Specific Implants</h3>
 														<br></br>
+														<p class="pbmit-text w-100 mx-auto text-center">Curewith3D patient-specific implants are manufactured using patient-specific CT imaging data and advanced 3D planning to replicate/replace patient-affected bone contours. Each implant is engineered to achieve the present anatomical fit.</p>
 													</div>
 												</div>
 
@@ -444,7 +635,7 @@ export default function Home() {
 							<div class="col-md-7">
 								<div class="contact-form-rightbox pbmit-bg-color-white">
 									<div class="pbmit-heading animation-style2">
-										<h2 class="pbmit-title">Let’s 3D Design Better Surgeries Together </h2>
+										<h2 class="pbmit-title">Let’s Operate Better Surgeries with a 3D Precise Plan.</h2>
 									</div>
 									<p class="pb-4">Contact us today to discuss your next case or request a demo.</p>
 									<form class="contact-form" id="contactForm" onSubmit={registerUser}>

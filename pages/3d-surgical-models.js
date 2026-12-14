@@ -16,10 +16,20 @@ export default function Home() {
 
 	const faqs = [
 		{ q: "What are 3D surgical models used for?", a: "3D surgical models are used for preoperative planning, surgical rehearsal, medical training, and patient education. They help surgeons visualize complex anatomy in a tangible format before performing the actual procedure." },
-		{ q: "How are 3D surgical models created?", a: "We create 3D surgical models using high-resolution CT or MRI scan data. The images are converted into detailed 3D reconstructions, segmented anatomically, and manufactured using advanced 3D printing technology for precise replication." },
+		{ q: "How are 3D surgical models created?", a: "We create 3D surgical models using high-resolution CT. The images are converted into detailed 3D reconstructions, segmented anatomically, and manufactured using advanced 3D printing technology for precise replication." },
 		{ q: "Are your 3D surgical models patient-specific?", a: "Yes. We offer patient-specific 3D surgical models designed from individual imaging data, ensuring accurate representation of unique anatomical structures and pathology." },
-		{ q: "Which specialties benefit from 3D surgical models?", a: "Specialties such as orthopedics, neurosurgery, cardiothoracic surgery, maxillofacial surgery, ENT, and trauma reconstruction benefit significantly from 3D surgical models for improved surgical planning and precision." },
+		{ q: "Which specialties benefit from 3D surgical models?", a: "Specialties such as orthopedics, neurosurgery, cardiothoracic surgery, maxillofacial surgery, ENT, kidney tumor, and tumor reconstruction benefit significantly from 3D surgical models, implants, and virtual surgery planning." },
 		{ q: "Do 3D surgical models reduce operating time?", a: "Yes. By allowing surgeons to plan and rehearse procedures in advance, 3D surgical models help reduce intraoperative uncertainty, streamline workflow, and potentially shorten operating room time." },
+	];
+
+	const benefits = [
+		"Enhanced visualization of complex anatomy",
+		"Accurate surgical planning accuracy",
+		"Pre-operative surgical rehearsal ",
+		"Accurate implant and fixation strategy planning",
+		"Complex pathology evaluation",
+		"Improved patient communication and consent discussions",
+		"Useful for resident training and surgical teaching",
 	];
 
 
@@ -240,14 +250,87 @@ export default function Home() {
 
 										<h4 class="small-title">From Scan to Tangible Insight</h4>
 									</div>
-									<p class="pbmit-text">
+									{/* <p class="pbmit-text">
 										Your work demands clarity—every cut, every angle, and every decision depends on how well you understand the human body beneath the surface. Our 3D surgical models help you move beyond flat screens and complex slices so you can interact with anatomy in a hands-on, intuitive way. Using advanced segmentation and medical-grade 3D printing, we convert your CT/MRI scans into highly detailed, life-sized anatomical models. These models merge the precision of radiology with the realism of physical structures, making them an essential tool for surgeons, educators, and medical device innovators. Whether you're planning a surgery, conducting medical training, or designing implants, our models bring true-to-life texture, dimension, and orientation to the table.
+									</p> */}
+									<p class="pbmit-text">
+										At Curewith3D, our 3D surgical models transform complex anatomical data into highly detailed, patient-specific physical replicas. These models bridge the gap between digital imaging and real-world surgical execution, through which surgeons plan, rehearse, and refine procedures with confidence.
+									</p>
+									<p class="pbmit-text">
+										Using advanced imaging segmentation and precision manufacturing technologies, we create realistic, high-accuracy models that support surgical planning, medical education, patient communication, and simulation training.
 									</p>
 								</div>
 							</div>
 						</div>
 					</div>
 				</section>
+
+
+				<section className="background">
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+
+								<div class="col-md-12 col-xl-6 align-items-center">
+									{/* <div class="flex align-items-center justify-content-center"> */}
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+
+											<h2 class="pbmit-title">What are 3D Anatomical Models?</h2>
+											<p className="cx-body-text">3D anatomical models are physical representations of anatomical structures created from CT or MRI scan data. Unlike generic educational replicas, our models are patient-specific and anatomically accurate. </p>
+											<p className="cx-body-text">These models merge the precision of radiology with the realism of physical structures, making them an essential tool for surgeons, educators, and medical device innovators. Whether you are planning a surgery, conducting medical training, or designing implants, our models bring true-to-life texture, dimension, and orientation to the table. </p>
+										</div>
+
+									</div>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/3d-anatomical-models.webp"
+											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section className="background2">
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/3d-benefits.webp"
+											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+
+											<h2 class="pbmit-title">Benefits of 3D Surgical Models</h2>
+											<p>Our models provide tangible clinical advantages, including:</p>
+											<ul class="list-group ajrt">
+												{benefits.map((item, i) => (
+													<li key={i} className="list-group-item">
+														<span class="pbmit-icon-list-icon">
+															<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+														</span>
+														{item}
+													</li>
+												))}
+											</ul>
+											<p>When surgeons hold the anatomy in their hands before surgery, they operate with greater clarity and confidence.</p>
+
+										</div>
+
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
 
 				<section class="site-content service-details pb-10 pt-10">
 					<div class="container">
@@ -347,7 +430,7 @@ export default function Home() {
 					</div>
 				</section>
 
-				<section className="mb-30">
+				{/* <section className="mb-30">
 					<div class="container pbmit-bg-color-white borderradius">
 						<div class="about-three-bg pt-30 pb-30">
 							<div class="row g-0 align-items-center">
@@ -399,7 +482,7 @@ export default function Home() {
 							</div>
 						</div>
 					</div>
-				</section>
+				</section> */}
 
 				{/* ================= FAQ ================= */}
 				<section className="section-lg pt-50 pb-50 pbmit-bg-color-light">
@@ -431,7 +514,7 @@ export default function Home() {
 							<div class="col-md-7">
 								<div class="contact-form-rightbox pbmit-bg-color-white">
 									<div class="pbmit-heading animation-style2">
-										<h2 class="pbmit-title">Send a message to staff</h2>
+										<h2 class="pbmit-title">Let’s Operate Better Surgeries with a 3D Precise Plan.</h2>
 									</div>
 									<p class="pb-4">Your email address will not be published. Required fields are marked *</p>
 									<form class="contact-form" id="contactForm" onSubmit={registerUser}>
