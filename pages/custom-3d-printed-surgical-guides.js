@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { TypeAnimation } from 'react-type-animation';
+import DigitalWorkflow from "../components/DigitalWorkflow";
 
 
 export default function Home() {
@@ -11,10 +12,10 @@ export default function Home() {
 
 	const faqs = [
 		{ q: "What are custom 3D-printed surgical guides?", a: "They are patient-specific tools designed using imaging data to guide bone cuts, drilling, and implant placement during surgery." },
-		{ q: "How accurate are custom 3D-printed surgical guides?", a: "They are designed using precise 3D modeling, often achieving sub-millimeter accuracy when properly positioned." },
-		{ q: "Are these custom 3D-printed surgical guides safe?", a: "Yes, these guides are manufactured from medical-grade materials in accordance with regulatory standards." },
-		{ q: "How long does it take to produce a custom 3D-printed surgical guide?", a: "Typically, 10-15 working days after design approval, depending on complexity." },
-		{ q: "Can custom 3D-printed surgical guides be used in revision surgeries?", a: "Yes, custom 3D-printed surgical guides are particularly valuable in complex revision and deformity cases." },
+		{ q: "How accurate are custom 3D -printed surgical guides?", a: "They are designed using precise 3D modeling, often achieving sub-millimeter accuracy when properly positioned." },
+		{ q: "Are these custom 3D -printed surgical guides safe?", a: "Yes, these guides are manufactured from medical-grade materials in accordance with regulatory standards." },
+		{ q: "How long does it take to produce a custom 3D -printed surgical guide?", a: "Printing typically takes 1-2 days, while planning takes 2-3 days." },
+		{ q: "Can custom 3D -printed surgical guides be used in revision surgeries?", a: "Yes, custom 3D -printed surgical guides are particularly valuable in complex revision and deformity cases." },
 	];
 
 
@@ -100,6 +101,41 @@ export default function Home() {
 			}
 		]
 	};
+
+
+	const keyAdvantages = [
+		"Patient-specific design based on the patient’s anatomy ",
+		"Defined, accurate bone cuts that sit well on operative bone",
+		"Controlled drill depth and angulation",
+		"Stable anatomical fit during surgery",
+		"Less exposure to the patient during surgery",
+	];
+
+
+	const guideBenefits = [
+		"High surgical accuracy",
+		"Guides ensure precise osteotomy or drilling location",
+		"Shorter surgical time",
+		"Improved implant placement",
+		"Accurate screw trajectory and implant positioning",
+		"Avoids nerves, vessels, and the spinal cord",
+		"Minimally invasive surgery support",
+		"Useful for complex anatomy",
+	];
+
+	const commonClinicalApplications = [
+		"Deformity correction surgeries",
+		"Tumor resections",
+		"Joint replacements ",
+		"Facial reconstruction",
+		"Revision procedures",
+		"Complex trauma cases",
+		"Infected regions ",
+		// "Patient-specific implant placement",
+		// "Limb lengthening and reconstruction",
+		// "Revision surgeries requiring precise anatomical restoration",
+	];
+
 
 
 	return (
@@ -233,154 +269,100 @@ export default function Home() {
 								<div class="about-us-one-right-box pbmit-bg-color-global serviceboxm">
 									<div class="pbmit-heading-subheading animation-style5">
 
-										<h4 class="small-title">
-											<TypeAnimation
-												sequence={[
-													100,
-													'Engineered Accuracy.',
-													800,
-													'Trusted by Surgeons.',
-													800,
-													'Engineered Accuracy.',
-													800,
-													'Preferred by Institutions.',
-													800,
-												]}
-												speed={20}
-												deletionSpeed={20}
-												repeat={Infinity}
-											/>
-										</h4>
+										<h4 class="small-title">Patient-Specific Surgical Guides</h4>
 									</div>
 									<p class="pbmit-text">
-										At Curewith3D, you get more than a standard surgical tool — you get a guide created to support your accuracy inside the operating room. Every cutting guide, bone alignment jig, and implant placement tool is shaped around the needs of modern surgery, giving you clear reference points and easier execution during complex steps. Designed using high-resolution imaging and manufactured with biocompatible, medical-grade resin, every 3D-printed surgical guide we deliver is customized according to the patient's exact anatomy and the surgeon's specific workflow. Hospitals and surgical centres count on these guides for orthopaedics, maxillofacial procedures, tumour resections, dental surgeries, and trauma reconstruction because they help make each step more predictable. Whether you’re correcting alignment, preparing a joint surface, or placing an implant, these guides support you with a clear fit, consistent depth control, and reliable angles. The outcome is a smoother workflow and better support for your team throughout the procedure.
+										At Curewith3D, we design and manufacture patient-specific surgical guides that transform preoperative surgery planning into intraoperative precision. Our patient-specific guides assist surgeons in performing complex procedures with greater accuracy, shorter operating time, and improved predictability.
 									</p>
+
+									<h4 className="cx-sub-heading whitecc">Key Advantages of Our Patient-Specific Surgical Guides:</h4>
+									<ul className="cx-bullet-list">
+										{keyAdvantages.map((item, i) => (
+											<li className="whitecc" key={i}><i className="pbmit-base-icon-checked"></i>{item}</li>
+										))}
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+					<br></br><br></br>
+				</section>
+
+				{/* What is a Patient-Specific Surgical Guide?  */}
+
+
+				<section className="background">
+					<br></br>
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+								<div className="col-md-12 text-center">
+									<h2 class="pbmit-title">What is a Patient-Specific Surgical Guide?</h2>
+									<p className="cx-body-text">Patient-specific surgical guides are designed from CT or MRI scan data. Patient-specific surgical guides enable surgeons to perform procedures with greater precision and efficiency. By matching the patient&apos;s unique anatomy, they improve implant placement, reduce surgical time, and enhance safety, making them especially valuable in complex surgical cases.</p>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/Specific-Surgical-Guide.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+											<h4 className="cx-sub-heading">Benefits of a patient-specific surgical guide:</h4>
+											<ul class="list-group ajrt">
+												{guideBenefits.map((item, i) => (
+													<li class="list-group-item" key={i}>
+														<span class="pbmit-icon-list-icon">
+															<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+														</span>
+														{item}</li>
+												))}
+											</ul>
+											<p className="cx-body-text cx-emphasis">Patient-specific surgical guides improve implant placement, reduce surgical time, and enhance overall safety by protecting critical structures such as nerves and blood vessels.</p>
+										</div>
+									</div>
 								</div>
 							</div>
 						</div>
 					</div>
 				</section>
 
-				<section class="px-xl-4 weserve pt-40">
-					<div class="container">
-						<div class="row">
-							<div className="col-sm-12">
-								<div class="pbmit-heading-subheading text-center animation-style2 mb-30">
-									<h2 class="pbmit-title">What Sets Curewith3D Apart?</h2>
+				<DigitalWorkflow />
+
+				<section className="background2">
+					<div class="container borderradius">
+						<div class="about-three-bg pt-30 pb-30">
+							<div class="row g-0 align-items-center">
+								<div className="col-sm-12 text-center">
+									<div className="pbmit-heading-subheading animation-style2 mb-20">
+										<h2 className="pbmit-title">Clinical Applications of Custom 3D-Printed Surgical Guides</h2>
+									</div>
+									<p className="cx-body-text mb-20">Custom 3D-printed surgical guides are ideal for :</p>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="video-box pr-30">
+										<img src="/images/main/service/Common-Clinical-Applications.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									</div>
+								</div>
+								<div class="col-md-12 col-xl-6">
+									<div class="about-three-content">
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+											<h2>Common Clinical Applications</h2>
+											<ul class="list-group ajrt">
+												{commonClinicalApplications.map((item, i) => (
+													<li className="list-group-item" key={i}>
+														<span class="pbmit-icon-list-icon">
+															<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+														</span>
+														{item}</li>
+												))}
+											</ul>
+											<p>When millimeter-level accuracy matters, personalized guides make the difference. </p>
+										</div>
+
+									</div>
 								</div>
 							</div>
-							<div className="col-sm-3">
-								<article class="pbmit-miconheading-style-7 swiper-slide">
-									<div class="pbmit-ihbox-style-7">
-										<div class="pbmit-ihbox-box">
-											<div class="pbmit-icon-wrapper">
-												<img src="/images/main/service/custom-3d-printed-surgical-guides/True End-to-End Collaboration.jpg" class="img-fluid" alt="" />
-												<h2 class="pbmit-element-title">
-													True End-to-End Collaboration
-												</h2>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<div class="pbmit-heading-desc">
-													We co-design with your surgical team to understand tumor margins, alignment angles, resection depths & fixation angles.
-												</div>
-											</div>
-										</div>
-									</div>
-								</article>
-							</div>
-							<div className="col-sm-3">
-								<article class="pbmit-miconheading-style-7 swiper-slide">
-									<div class="pbmit-ihbox-style-7">
-										<div class="pbmit-ihbox-box">
-											<div class="pbmit-icon-wrapper">
-												<img src="/images/main/service/custom-3d-printed-surgical-guides/Precision That Speaks for Itself.jpg" class="img-fluid" alt="" />
-												<h2 class="pbmit-element-title">
-													Precision That Speaks for Itself
-												</h2>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<div class="pbmit-heading-desc">
-													Each 3D surgical guide is designed with precision, ensuring confidence in resections, osteotomies, & implant insertions.
-												</div>
-											</div>
-										</div>
-
-									</div>
-								</article>
-							</div>
-							<div className="col-sm-3">
-								<article class="pbmit-miconheading-style-7 swiper-slide">
-									<div class="pbmit-ihbox-style-7">
-										<div class="pbmit-ihbox-box">
-											<div class="pbmit-icon-wrapper">
-												<img src="/images/main/service/custom-3d-printed-surgical-guides/Rapid Turnaround, Global Delivery.jpg" class="img-fluid" alt="" />
-												<h2 class="pbmit-element-title">
-													Rapid Turnaround, Global Delivery
-												</h2>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<div class="pbmit-heading-desc">
-													We work on accelerated lead times without compromising quality. From DICOM to door, our average turnaround is within days.
-												</div>
-											</div>
-										</div>
-
-									</div>
-								</article>
-							</div>
-							<div className="col-sm-3">
-								<article class="pbmit-miconheading-style-7 swiper-slide">
-									<div class="pbmit-ihbox-style-7">
-										<div class="pbmit-ihbox-box">
-											<div class="pbmit-icon-wrapper">
-												<img src="/images/main/service/custom-3d-printed-surgical-guides/Regulatory-Ready Process.jpg" class="img-fluid" alt="" />
-												<h2 class="pbmit-element-title">
-													Regulatory-Ready Process
-												</h2>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<div class="pbmit-heading-desc">All our patient-specific surgical guides are produced in certified facilities using medically approved, sterilizable materials.</div>
-											</div>
-										</div>
-
-									</div>
-								</article>
-							</div>
-
-						</div>
-					</div>
-				</section>
-
-
-				<section class="section-mdb pb-30 pt-30">
-					<div class="container-fluid">
-						<div class="swiper-slider marquee">
-							<Marquee>
-								<div class="swiper-wrapper">
-									<article class="pbmit-marquee-effect-style-1 swiper-slide">
-										<div class="pbmit-tag-wrapper">
-											<h2 class="pbmit-element-title" data-text="3D Surgical Models">
-												3D Surgical Models
-											</h2>
-										</div>
-									</article>
-									<article class="pbmit-marquee-effect-style-1 swiper-slide">
-										<div class="pbmit-tag-wrapper">
-											<h2 class="pbmit-element-title" data-text="Patient Specific Implants">
-												Patient Specific Implants
-											</h2>
-										</div>
-									</article>
-									<article class="pbmit-marquee-effect-style-1 swiper-slide">
-										<div class="pbmit-tag-wrapper">
-											<h2 class="pbmit-element-title" data-text="Custom 3D Printed Surgical Guides">
-												Custom 3D Printed Surgical Guides
-											</h2>
-										</div>
-									</article>
-
-								</div>
-							</Marquee>
 						</div>
 					</div>
 				</section>
@@ -397,6 +379,8 @@ export default function Home() {
 													<div class="pbmit-heading">
 														<h3 class="pbmit-title">Orthopedic Surgical Guides & Jigs </h3>
 													</div>
+													<p class="pbmit-text">Our orthopedic surgical guides and jigs are patient-specific tools designed from precise CT-based 3D planning to ensure accurate bone cuts, alignment, and implant positioning. They help reduce intraoperative guesswork, improve mechanical axis restoration, and enhance surgical efficiency in complex orthopedic procedures to achieve post-surgery structure. </p>
+													{/* <p class="pbmit-text">They help reduce intraoperative guesswork, improve mechanical axis restoration, and enhance surgical efficiency in complex orthopedic procedures to achieve post-surgery structure. </p> */}
 												</div>
 
 												<div className="col">
@@ -509,19 +493,19 @@ export default function Home() {
 													</div>
 												</div>
 
-												<div className="col-sm-4">
+												<div className="col-sm-6">
 													<div class="innerbox">
 														<img src="/images/main/service/custom-3d-printed-surgical-guides/Cranial Cutting Guide.jpg" class="img-fluid w-100" alt="Cranial Cutting Guide" />
 														<h5>Cranial surgical guides</h5>
 													</div>
 												</div>
-												<div className="col-sm-4">
+												{/* <div className="col-sm-4">
 													<div class="innerbox">
 														<img src="/images/main/service/custom-3d-printed-surgical-guides/Spinal-Jigs.jpg" class="img-fluid w-100" alt="Spinal-Jigs" />
 														<h5>Custom spinal jigs</h5>
 													</div>
-												</div>
-												<div className="col-sm-4">
+												</div> */}
+												<div className="col-sm-6">
 													<div class="innerbox">
 														<img src="/images/main/service/custom-3d-printed-surgical-guides/Pedicle screw placement.jpg" class="img-fluid w-100" alt="Pedicle screw placement" />
 														<h5>Pedicle screw placement</h5>
@@ -539,60 +523,6 @@ export default function Home() {
 					</div>
 				</section>
 
-
-				<section className="mb-30">
-					<div class="container pbmit-bg-color-white borderradius">
-						<div class="about-three-bg pt-30 pb-30">
-							<div class="row g-0 align-items-center">
-								<div class="col-md-12 col-xl-6">
-									<div class="video-box pt-20 pb-20 pl-30 pr-60">
-										<img src="images/main/service/why-do-our.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
-									</div>
-								</div>
-								<div class="col-md-12 col-xl-6">
-									<div class="about-three-content">
-										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h2 class="pbmit-title">Why Do Our Partners Trust Us?</h2>
-											<ul class="list-group ajrt">
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													100% Anatomical Fit
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Pre-Vetted Surgical Plans
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Faster Turnaround Time
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Uncompromised Quality
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													End to end collaboration
-												</li>
-											</ul>
-										</div>
-
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section>
 
 				{/* ================= FAQ ================= */}
 				<section className="section-lg pt-50 pb-50">
@@ -622,7 +552,7 @@ export default function Home() {
 							<div class="col-md-7">
 								<div class="contact-form-rightbox pbmit-bg-color-white">
 									<div class="pbmit-heading animation-style2">
-										<h2 class="pbmit-title">Let’s 3D Design Better Surgeries Together </h2>
+										<h2 class="pbmit-title">Let’s Operate Better Surgeries with a 3D Precise Plan.  </h2>
 									</div>
 									<p class="pb-4">Contact us today to discuss your next case or request a demo.</p>
 									<form class="contact-form" id="contactForm" onSubmit={registerUser}>

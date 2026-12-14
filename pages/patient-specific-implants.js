@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { TypeAnimation } from 'react-type-animation';
+import DigitalWorkflow from "../components/DigitalWorkflow";
 
 
 export default function Home() {
@@ -21,17 +22,17 @@ export default function Home() {
 		// { q: "Can patient-specific implants be used together with surgical guides?", a: "Yes. Patient-specific implants are often designed alongside patient-specific surgical guides and Virtual Surgical Planning (VSP) to improve implant positioning, surgical accuracy, and overall workflow efficiency." },
 	];
 
-	const workflowSteps = [
-		{ title: "Image Acquisition", description: "We receive high-resolution CT scans in DICOM format." },
-		{ title: "3D Anatomical Segmentation", description: "Using advanced medical software, our engineers convert scan data into a detailed 3D anatomical model of the region of interest." },
-		{ title: "Virtual Surgical Planning", description: "Segment data is presented to the surgeon, based on which surgical planning, resections, alignments, and reconstruction goals are defined." },
-		{ title: "Patient-Specific Guides & Implant Design", description: "Using advanced CAD software, used for medical application, we design patient-specific guides and implant for precise osteotomy and mimic natural anatomy." },
-		{ title: "Surgeon Approval", description: "The surgeon reviews and approves the design before manufacturing of guides and implants." },
-		{ title: "Additive Manufacturing", description: "We manufacture the model, guides, and implant using precision 3D printing technologies." },
-		{ title: "Post-Processing", description: "Implants undergo surface finishing and final quality assessment checks." },
-		{ title: "Delivery & Surgical Support", description: "The implant is delivered ready for sterilization, along with surgical guides and models, if required." },
-	];
+	const keyAdvantages = [
+		" Exact anatomical fit based on patient implants ",
 
+		" Accurate implant alignment and positioning ",
+
+		" Reduced intraoperative adjustments ",
+
+		" Greater surgical clarity and predictability ",
+
+		" Streamlined workflow from planning to closure "
+	];
 
 	const registerUser = async event => {
 		event.preventDefault()
@@ -257,6 +258,14 @@ export default function Home() {
 									<p class="pbmit-text">
 										At Curewith3D, we design and manufacture patient-specific implants (PSIs) that match each individual's exact anatomy. Using advanced 3D printing, virtual surgical planning, and additive manufacturing technologies, our customized implants reduce surgery time, enhance surgical precision, and improve clinical outcomes.
 									</p>
+
+									<h4 className="cx-sub-heading whitecc">What You Gain with CureWith3D Implants:</h4>
+									<ul className="cx-bullet-list">
+										{keyAdvantages.map((item, i) => (
+											<li className="whitecc" key={i}><i className="pbmit-base-icon-checked"></i>{item}</li>
+										))}
+										<p class="text-white mt-1">We combine engineering excellence with medical expertise to deliver implants that are not just replacements but anatomical restorations. </p>
+									</ul>
 								</div>
 							</div>
 						</div>
@@ -264,7 +273,7 @@ export default function Home() {
 				</section>
 
 				{/* What You Gain with CureWith3D Implants: */}
-				<section className="background">
+				{/* <section className="background">
 					<div class="container borderradius">
 						<div class="about-three-bg pt-30 pb-30">
 							<div class="row g-0 align-items-center">
@@ -319,12 +328,17 @@ export default function Home() {
 							</div>
 						</div>
 					</div>
-				</section>
+				</section> */}
 
 
 				<section className="mb-30 mt-50">
 					<div class="container pbmit-bg-color-white borderradius">
 						<div class="about-three-bg pt-30 pb-30">
+							<h2 class="pbmit-title mx-auto text-center">What are Patient-Specific Implants? </h2>
+							<p class="pbmit-text mx-auto text-center w-100 mt-20 mb-30">
+								Patient-specific implants are custom-designed 3D-printed medical implants created using a patient’s CT data. Unlike standard off-the-shelf implants, these are generally engineered to fit the patient’s unique anatomy precisely. They are manufactured in predetermined sizes and accommodate broad range of patient anatomies.
+
+							</p>
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pt-20 pb-20 pl-30 pr-60">
@@ -333,12 +347,9 @@ export default function Home() {
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="about-three-content">
-										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h2 class="pbmit-title">What are Patient-Specific Implants? </h2>
-											<p>
-												Patient-specific implants are custom-designed 3D-printed medical implants created using a patient’s CT data. Unlike standard off-the-shelf implants, these are generally engineered to fit the patient’s unique anatomy precisely. They are manufactured in predetermined sizes and accommodate broad range of patient anatomies.
 
-											</p>
+										<div class="pbmit-heading-subheading animation-style2 mb-10">
+
 											<h4>The process involves:</h4>
 
 											<ul class="list-group ajrt">
@@ -411,30 +422,7 @@ export default function Home() {
 
 
 				{/* Curewith3D's Workflow: From Imaging to Implantation */}
-				<section className="section-lg pt-50 pb-50">
-					<div className="container">
-						<div className="pbmit-heading-subheading text-center animation-style2 mb-10">
-							<h2 className="pbmit-title">Curewith3D&apos;s Workflow: From Imaging to Implantation</h2>
-						</div>
-						<p className="text-center mb-40">Our streamlined digital workflow ensures accuracy, transparency, and collaboration.</p>
-
-						<div className="row g-4">
-							{workflowSteps.map((step, i) => (
-								<div className="col-md-6 col-lg-3" key={i}>
-									<div className="innerbox h-100">
-										<div className="pbmit-fid-icon-wrapper">
-											<span className="pbmit-number">{String(i + 1).padStart(2, "0")}</span>
-										</div>
-										<h5>{step.title}</h5>
-										<p>{step.description}</p>
-									</div>
-								</div>
-							))}
-						</div>
-						<p className="text-center mt-30"><strong>This collaborative digital ecosystem reduces uncertainty and enhances surgical confidence.</strong></p>
-					</div>
-				</section>
-
+				<DigitalWorkflow />
 
 				{/* Advanced Technology & Materials */}
 				<section className="background2">
@@ -448,23 +436,23 @@ export default function Home() {
 											<p className="text-justify">
 												At Curewith3D, we use cutting-edge medical engineering technologies.
 											</p>
-											<h3 className="mt-20 mb-15">Materials</h3>
+											<h4 className="mt-20 mb-15">Materials</h4>
 											<div className="row g-2">
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h5 className="mb-1">Medical-grade Titanium (Ti-6Al-4V)</h5>
+														<h6 className="mb-1">Medical-grade Titanium (Ti-6Al-4V)</h6>
 														<p className="mb-0">Exceptional strength, promotes osseointegration, and is ideal for load-bearing areas.</p>
 													</div>
 												</div>
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h5 className="mb-1">PEEK (Polyether Ether Ketone)</h5>
+														<h6 className="mb-1">PEEK (Polyether Ether Ketone)</h6>
 														<p className="mb-0">Lightweight and radiolucent, with an elastic modulus closer to bone.</p>
 													</div>
 												</div>
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h5 className="mb-1">PEKK (Poly Ether Ketone Ketone)</h5>
+														<h6 className="mb-1">PEKK (Poly Ether Ketone Ketone)</h6>
 														<p className="mb-0">Lightweight and highly durable.</p>
 													</div>
 												</div>

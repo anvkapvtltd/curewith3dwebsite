@@ -7,6 +7,7 @@ import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import { TypeAnimation } from 'react-type-animation';
+import DigitalWorkflow from "../components/DigitalWorkflow";
 
 
 export default function Home() {
@@ -239,10 +240,10 @@ export default function Home() {
 										<h4 class="small-title">Precision that Starts Before the First Cut</h4>
 									</div>
 									<p class="pbmit-text text-justify">
-										Modern surgery demands accuracy long before the first incision. At Curewith3D, our Virtual Surgical Planning (VSP) solutions combine 3D surgical planning, digital surgical planning, and medical 3D-printing technologies to transform complex cases into structured, predictable procedures. By leveraging high-resolution imaging, advanced 3D modeling, and collaborative digital workflows, we enable patient-specific surgery that is tailored to each patient's unique anatomy, helping surgeons achieve superior clinical outcomes.
+										Modern surgery demands accuracy long before the first incision. At Curewith3D, our virtual surgery planning solutions transform complex cases into structured, predictable procedures. We combine high-resolution imaging, advanced 3D modeling, and collaborative digital workflows to support surgeons in achieving superior clinical results.
 									</p>
 									<p class="pbmit-text text-justify">
-										By integrating digital simulation into your surgical planning workflow, we help clinicians visualize, refine, and validate every surgical step before entering the operating room. From personalized treatment planning and surgical rehearsals to the design of patient-specific surgical guides and implants through medical 3D-printing, our virtual surgical planning platform enhances precision, minimizes intraoperative uncertainty, and supports better surgical efficiency across multiple specialties.
+										By integrating digital simulation into your planning for surgery, we help you visualize, refine, and validate every surgical step before entering the operating room.
 									</p>
 								</div>
 							</div>
@@ -263,40 +264,41 @@ export default function Home() {
 									<div class="about-three-content">
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
 											<h2>What is Virtual Surgery Planning?</h2>
-											<p>Virtual surgery planning (VSP) is a digital preoperative process that uses CT/MRI scan data to create a 3D anatomical model of the patient. Using VSP, surgeons can simulate osteotomies, resections, implant positioning, and reconstructions.</p>
+											<p>Virtual surgery planning (VSP) is a digital preoperative process that uses CT scan data to create a 3D anatomical model of the patient. Using VSP, surgeons can simulate osteotomies, resections, implant positioning, and reconstructions.</p>
+											<p>Instead of relying solely on intraoperative adjustments, you gain</p>
 											<h2 class="pbmit-title">What VSP Enables:</h2>
 											<ul class="list-group ajrt">
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Helps visualize complex anatomy in an accurate 3D environment before surgery
+													A clear anatomical roadmap
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Simulates surgical resections, osteotomies, and reconstructions
+													Predefined cutting planes
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Evaluates multiple surgical approaches before entering the operating room
+													Simulated implant positioning
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Optimizes implant positioning and fixation strategies
+													Alignment verification
 												</li>
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
-													Verifies anatomical alignment and surgical feasibility
+													Risk anticipation before surgery
 												</li>
-												<li class="list-group-item">
+												{/* <li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
@@ -307,7 +309,7 @@ export default function Home() {
 														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
 													</span>
 													Improves communication across the multidisciplinary surgical team
-												</li>
+												</li> */}
 											</ul>
 											<p>This approach enhances both surgical confidence and patient safety.</p>
 										</div>
@@ -450,6 +452,12 @@ export default function Home() {
 													</span>
 													Enhance interdisciplinary coordination and collaboration
 												</li>
+												<li class="list-group-item">
+													<span class="pbmit-icon-list-icon">
+														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
+													</span>
+													Overall, VSP transforms surgical workflows by improving planning, communication, and execution at every level.
+												</li>
 
 											</ul>
 											<p>Overall, VSP transforms surgical workflows by improving planning, communication, and execution at every level.</p>
@@ -477,7 +485,7 @@ export default function Home() {
 														<br></br>
 														<h3 class="pbmit-title">Orthopedic Planning</h3>
 														<p className="text-center">
-															VSP plays a vital role in modern orthopedic surgery by enabling surgeons to visualize patient-specific anatomy in three dimensions before entering the operating room. Our orthopedic planning solutions integrate CT-based 3D reconstruction, digital surgical simulation, and implant planning to support trauma reconstruction, deformity correction, joint reconstruction, tumor surgery, and revision procedures. This approach improves surgical precision, optimizes implant positioning, and contributes to more predictable clinical outcomes.
+															Our orthopedic planning solutions use advanced 3D reconstruction and virtual simulation to map complex bone anatomy with precision before surgery.
 														</p>
 													</div>
 												</div>
@@ -503,7 +511,7 @@ export default function Home() {
 												<div className="col-sm-3">
 													<div class="innerbox">
 														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
-														<h5>Trauma reconstruction</h5>
+														<h5>Tumor Reconstruction</h5>
 													</div>
 												</div>
 											</div>
@@ -526,8 +534,11 @@ export default function Home() {
 											<div class="row align-items-center servicepage">
 												<div class="col-md-12 col-xl-12 text-center">
 													<div class="pbmit-heading">
-														<h3 class="pbmit-title">Oral Maxillofacial VSP</h3>
+														<h3 class="pbmit-title">Oral Maxillofacial VSP </h3>
 													</div>
+													<p className="text-center">
+														Our Oral & Maxillofacial VSP enables precise simulation of jaw movements, osteotomies, and reconstructive procedures using detailed 3D anatomical models.
+													</p>
 												</div>
 
 												<div className="col-sm-4">
@@ -565,7 +576,7 @@ export default function Home() {
 													<div class="pbmit-heading">
 														<h3 class="pbmit-title">Soft Tissue & Organ-Based VSP</h3>
 														<p>
-															Our Organ-Based Virtual Surgical Planning (VSP) solutions enable surgeons to accurately visualize patient-specific anatomy and simulate complex procedures involving organs and surrounding critical structures. Using advanced 3D reconstruction, digital surgical simulation and collaborative planning, we support precise preoperative decision-making for complex oncological and reconstructive procedures involving the kidneys, liver, lungs, pancreas, and other anatomically challenging regions. This approach enhances surgical precision, preserves critical structures, and improves procedural predictability.
+															Our soft tissue & organ-based VSP allows surgeons to simulate complex procedures involving delicate anatomical structures with enhanced clarity and control.
 														</p>
 													</div>
 												</div>
@@ -599,59 +610,7 @@ export default function Home() {
 					</div>
 				</section>
 
-				<section className="mb-30">
-					<div class="container pbmit-bg-color-white borderradius">
-						<div class="about-three-bg pt-30 pb-30">
-							<div class="row g-0 align-items-center">
-								<div class="col-md-12 col-xl-6">
-									<div class="video-box pt-20 pb-20 pl-30 pr-60">
-										<img src="/images/main/service/simple-workflow.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
-									</div>
-								</div>
-								<div class="col-md-12 col-xl-6">
-									<div class="about-three-content">
-										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h2 class="pbmit-title">Simple Workflow. Clear Output</h2>
-											<ul class="list-group ajrt">
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Upload CT/MRI or DICOM files.
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Our biomedical engineers prepare segmented anatomy.
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Join the online planning session.
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Approve the final plan.
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Receive 3D visualization, guides, and a case report.
-												</li>
-											</ul>
-										</div>
-
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section>
+				<DigitalWorkflow />
 
 
 
@@ -683,7 +642,7 @@ export default function Home() {
 							<div class="col-md-7">
 								<div class="contact-form-rightbox pbmit-bg-color-white">
 									<div class="pbmit-heading animation-style2">
-										<h2 class="pbmit-title">Send a message to staff</h2>
+										<h2 class="pbmit-title">Let’s Operate Better Surgeries with a 3D Precise Plan</h2>
 									</div>
 									<p class="pb-4">Your email address will not be published. Required fields are marked *</p>
 									<form class="contact-form" id="contactForm" onSubmit={registerUser}>
