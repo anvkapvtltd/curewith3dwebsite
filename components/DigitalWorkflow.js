@@ -62,7 +62,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-file-image-o" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -84,7 +84,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-cubes" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -106,7 +106,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-desktop" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -128,7 +128,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-pencil-square-o" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -149,7 +149,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-check-circle" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -170,7 +170,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-print" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -191,7 +191,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-cogs" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
@@ -212,7 +212,7 @@ export default function DigitalWorkflow() {
                     <div class="pbmit-icon-wrapper d-flex align-items-center">
                       <div class="pbmit-ihbox-icon">
                         <div class="pbmit-ihbox-icon-wrapper pbmit-icon-type-icon">
-                          <img src="/images/icon/acquisition.png" alt="icon" style={{ width: "50px" }} />
+                          <i className="fa fa-truck" aria-hidden="true"></i>
                         </div>
                       </div>
                       <h3 class="pbmit-element-title">
