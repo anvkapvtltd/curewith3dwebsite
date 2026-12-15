@@ -269,13 +269,13 @@ export default function Home() {
 								<div class="about-us-one-right-box pbmit-bg-color-global serviceboxm">
 									<div class="pbmit-heading-subheading animation-style5">
 
-										<h4 class="small-title">Patient-Specific Surgical Guides</h4>
+										<h2 class="small-title">Patient-Specific Surgical Guides</h2>
 									</div>
 									<p class="pbmit-text">
 										At Curewith3D, we design and manufacture patient-specific surgical guides that transform preoperative surgery planning into intraoperative precision. Our patient-specific guides assist surgeons in performing complex procedures with greater accuracy, shorter operating time, and improved predictability.
 									</p>
 
-									<h4 className="cx-sub-heading whitecc">Key Advantages of Our Patient-Specific Surgical Guides:</h4>
+									<h3 className="cx-sub-heading whitecc">Key Advantages of Our Patient-Specific Surgical Guides:</h3>
 									<ul className="cx-bullet-list">
 										{keyAdvantages.map((item, i) => (
 											<li className="whitecc" key={i}><i className="pbmit-base-icon-checked"></i>{item}</li>
@@ -302,13 +302,13 @@ export default function Home() {
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/Specific-Surgical-Guide.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+										<img src="/images/main/service/Specific-Surgical-Guide.webp" class="img-fluid w-100 imgreduis20" alt="Patient-specific 3D-printed surgical guide" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="about-three-content">
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h4 className="cx-sub-heading">Benefits of a patient-specific surgical guide:</h4>
+											<h3 className="cx-sub-heading">Benefits of a patient-specific surgical guide:</h3>
 											<ul class="list-group ajrt">
 												{guideBenefits.map((item, i) => (
 													<li class="list-group-item" key={i}>
@@ -345,7 +345,7 @@ export default function Home() {
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/Common-Clinical-Applications.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+										<img src="/images/main/service/Common-Clinical-Applications.webp" class="img-fluid w-100 imgreduis20" alt="Clinical applications of custom 3D-printed surgical guides" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -468,7 +468,7 @@ export default function Home() {
 												</div>
 												<div className="col">
 													<div class="innerbox">
-														<img src="/images/main/service/custom-3d-printed-surgical-guides/BSSO.jpg" class="img-fluid w-100" alt="BSSO" />
+														<img src="/images/main/service/custom-3d-printed-surgical-guides/BSSO.jpg" class="img-fluid w-100" alt="Custom surgical guide for BSSO jaw surgery " />
 														<h5>Custom surgical guides for BSSO</h5>
 													</div>
 												</div>
@@ -532,7 +532,7 @@ export default function Home() {
 				<section className="pt-10 pb-50">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
-							<h4 className="pbmit-subtitle">FAQs</h4>
+							<h2 className="pbmit-subtitle">FAQs</h2>
 						</div>
 						<div className="row g-3">
 							{faqs.map((f, i) => (

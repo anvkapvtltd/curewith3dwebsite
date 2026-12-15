@@ -237,7 +237,7 @@ export default function Home() {
 								<div class="about-us-one-right-box pbmit-bg-color-global serviceboxm">
 									<div class="pbmit-heading-subheading animation-style5">
 
-										<h4 class="small-title">Precision that Starts Before the First Cut</h4>
+										<h2 class="small-title">Precision that Starts Before the First Cut</h2>
 									</div>
 									<p class="pbmit-text text-justify">
 										Modern surgery demands accuracy long before the first incision. At Curewith3D, our virtual surgery planning solutions transform complex cases into structured, predictable procedures. We combine high-resolution imaging, advanced 3D modeling, and collaborative digital workflows to support surgeons in achieving superior clinical results.
@@ -266,7 +266,7 @@ export default function Home() {
 											<h2>What is Virtual Surgery Planning?</h2>
 											<p>Virtual surgery planning (VSP) is a digital preoperative process that uses CT scan data to create a 3D anatomical model of the patient. Using VSP, surgeons can simulate osteotomies, resections, implant positioning, and reconstructions.</p>
 											<p>Instead of relying solely on intraoperative adjustments, you gain</p>
-											<h2 class="pbmit-title">What VSP Enables:</h2>
+											<h3 class="pbmit-title">What VSP Enables:</h3>
 											<ul class="list-group ajrt">
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
@@ -331,7 +331,7 @@ export default function Home() {
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
 											<h2>Why Virtual Surgery Planning Matters</h2>
 											<p>Traditionally, planning for surgery often relies on 2D imaging and manual measurements. In complex cases, this can introduce variability. Virtual surgery planning reduces uncertainty and supports evidence-based execution.</p>
-											<h2 class="pbmit-title">Key Advantages:</h2>
+											<h3 class="pbmit-title">Key Advantages:</h3>
 											<ul class="list-group ajrt">
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
@@ -492,25 +492,25 @@ export default function Home() {
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="3D virtual surgical planning of osteotomy cut on long bone" />
 														<h5>Osteotomies</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Custom fibula flap planning.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Custom fibula flap planning.jpg" class="img-fluid w-100" alt="Virtual surgical planning of custom fibula flap in 3D " />
 														<h5>Custom fibula flap planning</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Alignment corrections.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Alignment corrections.jpg" class="img-fluid w-100" alt="Virtual surgical planning for spinal deformity alignment correction " />
 														<h5>Alignment corrections</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="Virtual surgical planning for bone tumor resection and reconstruction" />
 														<h5>Tumor Reconstruction</h5>
 													</div>
 												</div>
@@ -543,13 +543,13 @@ export default function Home() {
 
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Mandible and maxilla reconstruction.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Mandible and maxilla reconstruction.jpg" class="img-fluid w-100" alt="3D skull model for mandible and maxilla reconstruction planning" />
 														<h5>Mandible and maxilla reconstruction </h5>
 													</div>
 												</div>
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Facial trauma.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Facial trauma.jpg" class="img-fluid w-100" alt="Virtual surgical planning for facial trauma with 3D skull and fixation plates" />
 														<h5>Facial trauma</h5>
 													</div>
 												</div>
@@ -582,19 +582,19 @@ export default function Home() {
 												</div>
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Tumors adjacent to vessels or ducts.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Tumors adjacent to vessels or ducts.jpg" class="img-fluid w-100" alt="3D kidney model with blood vessels for kidney tumor surgical planning" />
 														<h5>Kidney Tumor Planning</h5>
 													</div>
 												</div>
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Liver lesion planning.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/Liver lesion planning.jpg" class="img-fluid w-100" alt="3D liver model with vessels for liver lesion surgical planning" />
 														<h5>Liver Lesion Planning</h5>
 													</div>
 												</div>
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/pelvis tumor VSP.jpg" class="img-fluid w-100" alt="Virtual Surgery Planning (VSP)" />
+														<img src="/images/main/service/vsp/pelvis tumor VSP.jpg" class="img-fluid w-100" alt="3D pelvis model with tumor highlighted for pelvic tumor planning" />
 														<h5>Pelvic Tumor Planning</h5>
 													</div>
 												</div>
@@ -621,14 +621,14 @@ export default function Home() {
 				<section className="pt-10 pb-20 pbmit-bg-color-light">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
-							<h4 className="pbmit-subtitle">FAQs</h4>
+							<h2 className="pbmit-subtitle">FAQs</h2>
 						</div>
 						<div className="row g-3">
 							{faqs.map((f, i) => (
 								<div className="col-md-6" key={i}>
 									<div className={`cx-faq-item ${openFaq === i ? "active" : ""}`} onClick={() => setOpenFaq(openFaq === i ? -1 : i)}>
 										<div className="cx-faq-question">
-											<span>{f.q}</span>
+											<h3 className="fs-5">{f.q}</h3>
 											<span className="cx-faq-toggle">{openFaq === i ? "−" : "+"}</span>
 										</div>
 										{openFaq === i && <div className="cx-faq-answer">{f.a}</div>}

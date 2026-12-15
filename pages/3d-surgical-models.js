@@ -248,7 +248,7 @@ export default function Home() {
 								<div class="about-us-one-right-box pbmit-bg-color-global serviceboxm">
 									<div class="pbmit-heading-subheading animation-style5">
 
-										<h4 class="small-title">From Scan to Tangible Insight</h4>
+										<h2 class="small-title">From Scan to Tangible Insight</h2>
 									</div>
 									{/* <p class="pbmit-text">
 										Your work demands clarity—every cut, every angle, and every decision depends on how well you understand the human body beneath the surface. Our 3D surgical models help you move beyond flat screens and complex slices so you can interact with anatomy in a hands-on, intuitive way. Using advanced segmentation and medical-grade 3D printing, we convert your CT/MRI scans into highly detailed, life-sized anatomical models. These models merge the precision of radiology with the realism of physical structures, making them an essential tool for surgeons, educators, and medical device innovators. Whether you're planning a surgery, conducting medical training, or designing implants, our models bring true-to-life texture, dimension, and orientation to the table.
@@ -286,7 +286,7 @@ export default function Home() {
 								<div class="col-md-12 col-xl-6 order-1 order-md-2">
 									<div class="video-box">
 										<img src="/images/main/service/3d-anatomical-models.webp"
-											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+											class="img-fluid w-100 imgreduis20" alt="Patient-specific 3D-printed anatomical models from CT scan data" />
 									</div>
 								</div>
 							</div>
@@ -301,7 +301,7 @@ export default function Home() {
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-md-30">
 										<img src="/images/main/service/3d-benefits.webp"
-											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+											class="img-fluid w-100 imgreduis20" alt="3D surgical models used for surgical planning and training" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -342,80 +342,80 @@ export default function Home() {
 											<div class="row align-items-center servicepage">
 												<div class="col-md-12 col-xl-12 text-center">
 													<div class="pbmit-heading">
-														<h3 class="pbmit-title">Explore Our Range of Anatomical Models </h3>
+														<h2 class="pbmit-title">Explore Our Range of Anatomical Models </h2>
 														<p class="pbmit-text">We offer a comprehensive portfolio of 3D surgical models for key human systems:</p>
 													</div>
 												</div>
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/brain-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/brain-anatomy-model.jpg" class="img-fluid w-100" alt="Patient-specific 3D-printed brain anatomy model" />
 														<h5>Brain Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/anatomical-heart-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/anatomical-heart-model.jpg" class="img-fluid w-100" alt="3D-printed anatomical heart model" />
 														<h5>Anatomical Heart Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/Lung.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/Lung.jpg" class="img-fluid w-100" alt="3D-printed lung anatomy model" />
 														<h5>Lung Anatomy Model </h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/eye-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/eye-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed eye anatomy model" />
 														<h5>Eye Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/ear-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/ear-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed ear anatomy model " />
 														<h5>Ear Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/hand-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/hand-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed hand anatomy model " />
 														<h5>Hand Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/foot-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/foot-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed foot anatomy model" />
 														<h5>Foot Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/anatomical-spine-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/anatomical-spine-model.jpg" class="img-fluid w-100" alt="3D-printed anatomical spine model" />
 														<h5>Anatomical Spine Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/neck-anatomy-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/neck-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed neck anatomy model " />
 														<h5>Neck Anatomy Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/pelvis-3d-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/pelvis-3d-model.jpg" class="img-fluid w-100" alt="3D-printed pelvis model" />
 														<h5>Pelvis 3D Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/scapula-3d-model.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="images/main/service/3d-surgical-models/all/scapula-3d-model.jpg" class="img-fluid w-100" alt="3D-printed scapula model" />
 														<h5>Scapula 3D Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/3d-surgical-models/all/3D-Model-of-Knee-Joint.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
+														<img src="/images/main/service/3d-surgical-models/all/3D-Model-of-Knee-Joint.jpg" class="img-fluid w-100" alt="3D-printed model of knee joint" />
 														<h5>3D Model of Knee Joint</h5>
 													</div>
 												</div>
@@ -488,14 +488,14 @@ export default function Home() {
 				<section className="section-lg pt-50 pb-50 pbmit-bg-color-light">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
-							<h4 className="">FAQs</h4>
+							<h2 className="">FAQs</h2>
 						</div>
 						<div className="row g-3">
 							{faqs.map((f, i) => (
 								<div className="col-md-6" key={i}>
 									<div className={`cx-faq-item ${openFaq === i ? "active" : ""}`} onClick={() => setOpenFaq(openFaq === i ? -1 : i)}>
 										<div className="cx-faq-question">
-											<span>{f.q}</span>
+											<h3 className="fs-5">{f.q}</h3>
 											<span className="cx-faq-toggle">{openFaq === i ? "−" : "+"}</span>
 										</div>
 										{openFaq === i && <div className="cx-faq-answer">{f.a}</div>}
