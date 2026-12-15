@@ -234,7 +234,7 @@ export default function Index({ initialPosts, totalPages }) {
 
                           {/* TITLE */}
                           <h3 className="pbmit-post-title">
-                            <Link href={`/blog/${post.slug}`}>{postTitle}</Link>
+                            {/* <Link href={`/blog/${post.slug}`}>{postTitle}</Link> */}
                           </h3>
 
                           {/* DESC */}

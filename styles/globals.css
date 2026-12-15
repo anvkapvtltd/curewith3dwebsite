@@ -1,0 +1,9 @@
+.patient-specific-video-box {
+	padding: 0;
+}
+
+@media (min-width: 768px) {
+	.patient-specific-video-box {
+		padding: 20px 60px 20px 30px;
+	}
+}

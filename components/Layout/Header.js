@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import "react-hamburger-menus/dist/style.css";
 
 export default function Header() {
@@ -13,6 +13,24 @@ export default function Header() {
     setMenuOpen(false);
     setOpenSubmenu(null);
   }
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    const handleEscape = (event) => {
+      if (event.key === "Escape") closeMenu();
+    };
+
+    window.addEventListener("keydown", handleEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleEscape);
+    };
+  }, [menuOpen]);
 
   function handleServicesClick(e) {
     e.preventDefault();
@@ -62,9 +80,14 @@ export default function Header() {
                         className={menuOpen ? "collapse navbar-collapse clearfix show" : "collapse navbar-collapse clearfix"}
                         id="pbmit-menu"
                       >
-						
+
                         <div className="pbmit-menu-wrap">
-                          <span className="closepanel" onClick={closeMenu}>
+                          <button
+                            type="button"
+                            className="closepanel"
+                            onClick={closeMenu}
+                            aria-label="Close navigation"
+                          >
                             <svg
                               className="qodef-svg--close qodef-m"
                               xmlns="http://www.w3.org/2000/svg"
@@ -75,7 +98,7 @@ export default function Header() {
                               <rect width="36" height="1" transform="translate(0.707) rotate(45)"></rect>
                               <rect width="36" height="1" transform="translate(0 25.456) rotate(-45)"></rect>
                             </svg>
-                          </span>
+                          </button>
                           <ul className="navigation clearfix">
                             <li className="dropdown active">
                               <a href="/" onClick={closeMenu}>Home</a>
@@ -85,13 +108,18 @@ export default function Header() {
                             </li>
 
                             <li className={openSubmenu === "services" ? "dropdown menu-open" : "dropdown"}>
-                              <a href="#" onClick={handleServicesClick}>
+                              <button
+                                type="button"
+                                className="mobile-submenu-toggle"
+                                onClick={handleServicesClick}
+                                aria-expanded={openSubmenu === "services"}
+                              >
                                 Services
                                 <span className="dropdown-arrow">
                                   {openSubmenu === "services" ? "-" : "+"}
                                 </span>
-                              </a>
-                              <ul>
+                              </button>
+                              <ul className={openSubmenu === "services" ? "submenu-list submenu-open" : "submenu-list"}>
                                 <li><a href="/patient-specific-implants" onClick={closeMenu}>Patient Specific Implants</a></li>
                                 <li><a href="/custom-3d-printed-surgical-guides" onClick={closeMenu}>Custom 3D Printed Surgical Guides</a></li>
                                 <li><a href="/virtual-surgical-planning" onClick={closeMenu}>Virtual Surgical Planning</a></li>
@@ -100,13 +128,18 @@ export default function Header() {
                             </li>
 
                             <li className={openSubmenu === "resources" ? "dropdown menu-open" : "dropdown"}>
-                              <a href="#" onClick={handleResourcesClick}>
+                              <button
+                                type="button"
+                                className="mobile-submenu-toggle"
+                                onClick={handleResourcesClick}
+                                aria-expanded={openSubmenu === "resources"}
+                              >
                                 resources
                                 <span className="dropdown-arrow">
                                   {openSubmenu === "resources" ? "-" : "+"}
                                 </span>
-                              </a>
-                              <ul>
+                              </button>
+                              <ul className={openSubmenu === "resources" ? "submenu-list submenu-open" : "submenu-list"}>
                                 <li><a href="/blog/" onClick={closeMenu}>Blogs</a></li>
                                 <li><a href="/case-studies/" onClick={closeMenu}>Case Studies</a></li>
                               </ul>
@@ -148,7 +181,7 @@ export default function Header() {
         </div>
       </header>
 
- 
+
 
       <style jsx global>{`
         /* ===== DESKTOP (1200px and up): submenu opens on HOVER ===== */
@@ -186,8 +219,29 @@ export default function Header() {
           .navigation > li:hover > ul {
             display: block !important;
           }
+          .navigation > li > .mobile-submenu-toggle {
+            display: inline-flex !important;
+            align-items: center;
+            border: 0;
+            background: transparent;
+            padding: 0;
+            color: #0060AA;
+            font-family: "Kommon Grotesk";
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 100px;
+            text-transform: uppercase;
+            cursor: pointer;
+          }
+          .navigation > li > .mobile-submenu-toggle:hover {
+            color: var(--pbmit-global-color);
+          }
           .navigation .dropdown-arrow {
             display: none;
+          }
+          .mobile-submenu-toggle {
+            display: none !important;
           }
           .closepanel {
             display: none;
@@ -197,24 +251,26 @@ export default function Header() {
         /* ===== MOBILE (below 1200px): hamburger + click submenu ===== */
         @media (max-width: 1199px) {
           .navbar-collapse {
-            display: none;
+            display: block !important;
             position: fixed !important;
             top: 0 !important;
             right: 0 !important;
             left: auto !important;
             width: 300px !important;
-            max-width: 85% !important;
+            max-width: calc(100vw - 20px) !important;
             height: 100vh !important;
             background: #ffffff !important;
             z-index: 1001 !important;
             overflow-y: auto !important;
-            transition: transform 0.3s ease !important;
-            transform: translateX(100%);
+            visibility: hidden !important;
+            transition: transform 0.3s ease, visibility 0.3s ease !important;
+            transform: translateX(100%) !important;
             margin: 0 !important;
             padding: 0 !important;
           }
           .navbar-collapse.show {
             display: block !important;
+            visibility: visible !important;
             transform: translateX(0) !important;
           }
           .pbmit-mobile-menu-bg {
@@ -228,13 +284,21 @@ export default function Header() {
             display: block !important;
           }
           .pbmit-menu-wrap {
+            position: static !important;
+            right: auto !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: none !important;
             background: #ffffff !important;
             width: 100% !important;
             height: 100% !important;
+            box-sizing: border-box !important;
+            padding-top: 68px !important;
           }
           .navigation {
             display: block !important;
-            padding: 20px !important;
+            box-sizing: border-box !important;
+            padding: 0 20px 20px !important;
             margin: 0 !important;
             list-style: none !important;
             width: 100% !important;
@@ -256,18 +320,48 @@ export default function Header() {
             opacity: 1 !important;
             visibility: visible !important;
           }
-          .navigation ul ul {
-            display: none;
+          .mobile-submenu-toggle {
+            display: flex !important;
+            width: 100% !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            box-sizing: border-box !important;
+            padding: 12px 0 !important;
+            border: 0 !important;
+            background: transparent !important;
+            color: #222222 !important;
+            font-family: inherit !important;
+            font-size: 16px !important;
+            text-align: left !important;
+            cursor: pointer;
+          }
+          .navigation > li > .submenu-list {
+            display: none !important;
+            position: static !important;
+            width: 100% !important;
+            min-width: 0 !important;
+            height: auto !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: none !important;
             padding-left: 15px !important;
             margin: 0 !important;
             list-style: none !important;
             background: #ffffff !important;
           }
-          .navigation ul ul li a {
+          .navigation > li > .submenu-list.submenu-open {
+            display: block !important;
+          }
+          .navigation > li > .submenu-list li {
+            padding: 0 !important;
+            border: 0 !important;
+          }
+          .navigation > li > .submenu-list li a {
             color: #444444 !important;
             padding: 10px 0 !important;
             display: block !important;
             font-size: 14px !important;
+            text-decoration: none !important;
           }
           .navigation li.menu-open > ul {
             display: block !important;
@@ -283,6 +377,8 @@ export default function Header() {
             padding: 15px !important;
             cursor: pointer;
             color: #222222 !important;
+            background: transparent !important;
+            border: 0 !important;
           }
           .closepanel svg {
             fill: #222222 !important;

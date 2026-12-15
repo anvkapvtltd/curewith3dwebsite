@@ -121,7 +121,7 @@ export default function Home() {
 	return (
 		<>
 			<Head>
-				<title>Patient-Specific Implants for 3D-Printed Orthopedic Surgery | Curewith3D</title>
+				<title>Patient-Specific Implants for 3D-Printed Surgery | Curewith3D</title>
 				<meta name="description" content="Curewith3D offers patient-specific implants for 3D-printed orthopedic surgery, combining advanced 3D planning, customised implant design, and precision manufacturing for better surgical outcomes." />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<link rel="icon" href="/favicon.ico" />
@@ -259,7 +259,7 @@ export default function Home() {
 										At Curewith3D, we design and manufacture patient-specific implants (PSIs) that match each individual's exact anatomy. Using advanced 3D printing, virtual surgical planning, and additive manufacturing technologies, our customized implants reduce surgery time, enhance surgical precision, and improve clinical outcomes.
 									</p>
 
-									<h4 className="cx-sub-heading whitecc">What You Gain with CureWith3D Implants:</h4>
+									<h2 className="cx-sub-heading whitecc">What You Gain with CureWith3D Implants:</h2>
 									<ul className="cx-bullet-list">
 										{keyAdvantages.map((item, i) => (
 											<li className="whitecc" key={i}><i className="pbmit-base-icon-checked"></i>{item}</li>
@@ -272,63 +272,7 @@ export default function Home() {
 					</div>
 				</section>
 
-				{/* What You Gain with CureWith3D Implants: */}
-				{/* <section className="background">
-					<div class="container borderradius">
-						<div class="about-three-bg pt-30 pb-30">
-							<div class="row g-0 align-items-center">
-								<div class="col-md-12 col-xl-6">
-									<div class="video-box pr-30">
-										<img src="/images/main/service/What-You-Gain-with-CureWith3D-Implants.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
-									</div>
-								</div>
-								<div class="col-md-12 col-xl-6">
-									<div class="about-three-content">
-										<div class="pbmit-heading-subheading animation-style2 mb-10">
 
-											<h2 class="pbmit-title">What You Gain with CureWith3D Implants:</h2>
-											<ul class="list-group ajrt">
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Exact anatomical fit based on patient implants
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Accurate implant alignment and positioning
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Reduced intraoperative adjustments
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Greater surgical clarity and predictability
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Streamlined workflow from planning to closure
-												</li>
-
-											</ul>
-											<p>We combine engineering excellence with medical expertise to deliver implants that are not just replacements but anatomical restorations.</p>
-										</div>
-
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section> */}
 
 
 				<section className="mb-30 mt-50">
@@ -341,8 +285,9 @@ export default function Home() {
 							</p>
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
-									<div class="video-box pt-20 pb-20 pl-30 pr-60">
-										<img src="images/main/service/What-Are-Patient.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									<div class="video-box patient-specific-video-box">
+										<img src="images/main/service/What-Are-Patient.jpg" class="img-fluid w-100 imgreduis20"
+											alt="3D-printed patient-specific implant designed from patient CT scan data" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -350,7 +295,7 @@ export default function Home() {
 
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
 
-											<h4>The process involves:</h4>
+											<h3>The process involves:</h3>
 
 											<ul class="list-group ajrt">
 												<li class="list-group-item">
@@ -377,7 +322,7 @@ export default function Home() {
 													</span>
 													3D printing using medical-grade materials and printers
 												</li>
-												<h4>Key advantages of patient-specific implants:</h4>
+												<h3>Key advantages of patient-specific implants:</h3>
 
 												<li class="list-group-item">
 													<span class="pbmit-icon-list-icon">
@@ -422,7 +367,12 @@ export default function Home() {
 
 
 				{/* Curewith3D's Workflow: From Imaging to Implantation */}
-				<DigitalWorkflow />
+
+				<section className="mb-30 mt-50">
+					<div class="container pbmit-bg-color-white borderradius">
+						<DigitalWorkflow />
+					</div>
+				</section>
 
 				{/* Advanced Technology & Materials */}
 				<section className="background2">
@@ -436,23 +386,24 @@ export default function Home() {
 											<p className="text-justify">
 												At Curewith3D, we use cutting-edge medical engineering technologies.
 											</p>
-											<h4 className="mt-20 mb-15">Materials</h4>
+											<h3 className="mt-20 mb-15">Materials</h3>
 											<div className="row g-2">
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h6 className="mb-1">Medical-grade Titanium (Ti-6Al-4V)</h6>
+														<h4 className="mb-1">Medical-grade Titanium (Ti-6Al-4V)</h4>
 														<p className="mb-0">Exceptional strength, promotes osseointegration, and is ideal for load-bearing areas.</p>
 													</div>
 												</div>
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h6 className="mb-1">PEEK (Polyether Ether Ketone)</h6>
+														<h4 className="mb-1">PEEK (Polyether Ether Ketone)</h4
+														>
 														<p className="mb-0">Lightweight and radiolucent, with an elastic modulus closer to bone.</p>
 													</div>
 												</div>
 												<div className="col-12">
 													<div className="pbmit-bg-color-white border rounded p-3">
-														<h6 className="mb-1">PEKK (Poly Ether Ketone Ketone)</h6>
+														<h4 className="mb-1">PEKK (Poly Ether Ketone Ketone)</h4>
 														<p className="mb-0">Lightweight and highly durable.</p>
 													</div>
 												</div>
@@ -466,8 +417,9 @@ export default function Home() {
 								</div>
 
 								<div class="col-md-12 col-xl-6">
-									<div class="video-box pr-30">
-										<img src="/images/main/service/Advanced-Technology-&-Materials.webp" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+									<div class="video-box">
+										<img src="/images/main/service/advanced-technology-materials.webp" class="img-fluid w-100 imgreduis20"
+											alt="Medical-grade titanium, PEEK and PEKK materials for patient-specific implants" />
 									</div>
 								</div>
 							</div>
@@ -519,7 +471,7 @@ export default function Home() {
 											<div class="row align-items-center servicepage">
 												<div class="col-md-12 col-xl-12 text-center">
 													<div class="pbmit-heading">
-														<h3 class="pbmit-title">Patient Specific Implants</h3>
+														<h2 class="pbmit-title">Patient Specific Implants</h2>
 														<br></br>
 														<p class="pbmit-text w-100 mx-auto text-center">Curewith3D patient-specific implants are manufactured using patient-specific CT imaging data and advanced 3D planning to replicate/replace patient-affected bone contours. Each implant is engineered to achieve the present anatomical fit.</p>
 													</div>
@@ -527,42 +479,45 @@ export default function Home() {
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/Pelvic-Implant.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Pelvis Implant</h5>
+														<img src="/images/main/service/patient-specific-implants/Pelvic-Implant.jpg" class="img-fluid w-100"
+															alt="Patient-specific 3D-printed pelvic implant" />
+														<h3 class="fs-6">Pelvis Implant</h3>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/cranial-implant.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Cranial implant </h5>
+														<img src="/images/main/service/patient-specific-implants/cranial-implant.jpg" class="img-fluid w-100"
+															alt="Custom cranial implant for skull reconstruction" />
+														<h3 class="fs-6">Cranial implant </h3>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/3D-joint-replacement-Implants.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Custom Talus Implant</h5>
-													</div>
-												</div>
-
-
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/patient-specific-implants/BSSO.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>SSO / BSSO implant</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/Spinal-Cage.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Spinal Cage</h5>
+														<img src="/images/main/service/patient-specific-implants/3D-joint-replacement-Implants.jpg" class="img-fluid w-100"
+															alt="Custom 3D-printed talus implant for ankle joint replacement" />
+														<h3 class="fs-6">Custom Talus Implant</h3>
 													</div>
 												</div>
 
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/Tibia.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Custom Tibia Implant</h5>
+														<img src="images/main/service/patient-specific-implants/BSSO.jpg" class="img-fluid w-100" alt="Patient-specific SSO / BSSO implant for jaw surgery" />
+														<h3 class="fs-6">SSO / BSSO implant</h3>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Spinal-Cage.jpg" class="img-fluid w-100" alt="3D-printed patient-specific spinal cage implant" />
+														<h3 class="fs-6">Spinal Cage</h3>
+													</div>
+												</div>
+
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Tibia.jpg" class="img-fluid w-100" alt="Custom tibia implant for bone reconstruction " />
+														<h3 class="fs-6">Custom Tibia Implant</h3>
 													</div>
 												</div>
 
@@ -570,15 +525,15 @@ export default function Home() {
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/chin-implants.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Chin Implant</h5>
+														<img src="/images/main/service/patient-specific-implants/chin-implants.jpg" class="img-fluid w-100" alt="Patient-specific chin implant for facial reconstruction" />
+														<h3 class="fs-6">Chin Implant</h3>
 													</div>
 												</div>
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/patient-specific-dental-implant.jpg" class="img-fluid w-100" alt="Brain Anatomy Model" />
-														<h5>Patient-specific dental implant</h5>
+														<img src="/images/main/service/patient-specific-implants/patient-specific-dental-implant.jpg" class="img-fluid w-100" alt="Patient-specific dental implant designed from CT data" />
+														<h3 class="fs-6">Patient-specific dental implant</h3>
 													</div>
 												</div>
 
@@ -595,10 +550,10 @@ export default function Home() {
 
 
 
-				<section className="section-lg pt-50 pb-50">
+				<section className=" pb-50">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
-							<h4 className="pbmit-subtitle">FAQs</h4>
+							<h2 className="pbmit-subtitle">FAQs</h2>
 						</div>
 						<div className="row g-3">
 							{faqs.map((f, i) => (
@@ -677,11 +632,7 @@ export default function Home() {
 						</div>
 					</div>
 				</section>
-
-
 			</div>
-
-
 		</>
 	);
 }

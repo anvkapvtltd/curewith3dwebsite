@@ -473,7 +473,7 @@ export default function Home() {
 					</div>
 				</section>
 
-
+				{/* 
 				<section class="section-mdb pb-50 pt-50">
 					<div class="container-fluid">
 						<div class="swiper-slider marquee">
@@ -504,7 +504,7 @@ export default function Home() {
 							</Marquee>
 						</div>
 					</div>
-				</section>
+				</section> */}
 				{/* <!-- Marquee End -->
 
 			<!-- Service Start -->  */}
@@ -755,7 +755,7 @@ export default function Home() {
 					</div>
 				</section>
 				<section class="section-lgx pt-40 pb-40 about-three-bg pbmit-bg-color-white mt-50 mb-50">
-					<div class="container">
+					<div class="">
 						<div class="pbmit-heading-subheading text-center animation-style2">
 							<h2 class="pbmit-title">Specialties We Serve </h2>
 						</div>
@@ -1130,7 +1130,7 @@ export default function Home() {
 
 
 				<section class="px-xl-4 px-2 weserve">
-					<div class="container-fluid">
+					<div class="container-flui px-20">
 						<div class="row">
 							<div className="col-sm-12">
 								<div class="pbmit-heading-subheading text-center animation-style2">
@@ -1213,10 +1213,10 @@ export default function Home() {
 				</section>
 
 				<section class="px-xl-4 px-2 weserve">
-					<div class="container-fluid">
+					<div class="container-flu px-20">
 						<div class="row">
 							<div className="col-sm-12">
-								<div class="pbmit-heading-subheading text-center animation-style2 mb-20 pt-50">
+								<div class="pbmit-heading-subheading text-center animation-style2 mb-20 mt-10">
 									<h2 class="pbmit-title">Latest News</h2>
 									{/* <p>Because precision begins before the incision.</p> */}
 								</div>
@@ -1252,7 +1252,7 @@ export default function Home() {
 
 
 				<section class="px-xl-4 px-2 mt-50">
-					<div class="container-fluid">
+					<div class="container-flui px-20">
 						<div class="row g-0">
 							<div class="col-md-12 col-xl-6 fadeInLeft animated">
 								<div class="contact-one-bg transform-your-surgical"></div>

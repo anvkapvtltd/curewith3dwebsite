@@ -271,7 +271,7 @@ export default function Home() {
 						<div class="about-three-bg pt-30 pb-30">
 							<div class="row g-0 align-items-center">
 
-								<div class="col-md-12 col-xl-6 align-items-center">
+								<div class="col-md-12 col-xl-6 order-2 order-md-1 align-items-center">
 									{/* <div class="flex align-items-center justify-content-center"> */}
 									<div class="about-three-content">
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
@@ -283,8 +283,8 @@ export default function Home() {
 
 									</div>
 								</div>
-								<div class="col-md-12 col-xl-6">
-									<div class="video-box pr-30">
+								<div class="col-md-12 col-xl-6 order-1 order-md-2">
+									<div class="video-box">
 										<img src="/images/main/service/3d-anatomical-models.webp"
 											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
 									</div>
@@ -299,7 +299,7 @@ export default function Home() {
 						<div class="about-three-bg pt-30 pb-30">
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
-									<div class="video-box pr-30">
+									<div class="video-box pr-md-30">
 										<img src="/images/main/service/3d-benefits.webp"
 											class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
 									</div>

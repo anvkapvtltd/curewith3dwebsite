@@ -29,7 +29,7 @@ body {
 
 /** Homepage 01 **/
 .about-us-section-one {
-    padding: 30px 40px 30px 40px;
+    /* padding: 30px 40px 30px 40px; */
 }
 
 .fadeIn {
@@ -3143,6 +3143,12 @@ th {
     padding-right: 30px;
 }
 
+@media (min-width: 768px) {
+    .pr-md-30 {
+        padding-right: 30px;
+    }
+}
+
 .pr-40 {
     padding-right: 40px;
 }
@@ -3826,14 +3832,16 @@ th {
 
 .dds {
     background: #0060aa;
-    padding: 45px;
+    padding: 15px;
     width: 100%;
 }
 
-.cfgf a {
-    float: left;
-    width: 29%;
-    margin: 20px;
+@media (min-width: 768px) {
+    .cfgf a {
+        float: left;
+        width: 29%;
+        margin: 20px;
+    }
 }
 
 .text-justify {

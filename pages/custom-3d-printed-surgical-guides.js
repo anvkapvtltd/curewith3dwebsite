@@ -327,7 +327,11 @@ export default function Home() {
 					</div>
 				</section>
 
-				<DigitalWorkflow />
+				<section className="mb-30 mt-50">
+					<div class="container pbmit-bg-color-white borderradius">
+						<DigitalWorkflow />
+					</div>
+				</section>
 
 				<section className="background2">
 					<div class="container borderradius">
@@ -525,7 +529,7 @@ export default function Home() {
 
 
 				{/* ================= FAQ ================= */}
-				<section className="section-lg pt-50 pb-50">
+				<section className="pt-10 pb-50">
 					<div className="container">
 						<div className="pbmit-heading-subheading text-center animation-style2 mb-30">
 							<h4 className="pbmit-subtitle">FAQs</h4>
