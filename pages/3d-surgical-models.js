@@ -353,34 +353,37 @@ export default function Home() {
 														<h5>Brain Anatomy Model</h5>
 													</div>
 												</div>
+
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/anatomical-heart-model.jpg" class="img-fluid w-100" alt="3D-printed anatomical heart model" />
-														<h5>Anatomical Heart Model</h5>
+														<img src="images/main/service/3d-surgical-models/all/3D-Printed-Mandible-Model.jpg" class="img-fluid w-100" alt="3D-Printed Mandible Model" />
+														<h5>3D-Printed Mandible Model</h5>
+													</div>
+												</div>
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="images/main/service/3d-surgical-models/all/Training-Models.jpg" class="img-fluid w-100" alt="3D-Printed Training Models" />
+														<h5>Training Models</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/Lung.jpg" class="img-fluid w-100" alt="3D-printed lung anatomy model" />
-														<h5>Lung Anatomy Model </h5>
+														<img src="/images/main/service/3d-surgical-models/all/3D-Model-of-Knee-Joint.jpg" class="img-fluid w-100" alt="3D-printed model of knee joint" />
+														<h5>3D Model of Knee Joint</h5>
+													</div>
+												</div>
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/3d-surgical-models/all/Finger Model.jpg" class="img-fluid w-100" alt="3D-printed model of finger" />
+														<h5>Finger Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/eye-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed eye anatomy model" />
-														<h5>Eye Anatomy Model</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/ear-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed ear anatomy model " />
-														<h5>Ear Anatomy Model</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/hand-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed hand anatomy model " />
-														<h5>Hand Anatomy Model</h5>
+														<img src="/images/main/service/3d-surgical-models/all/Cranial Model.jpg" class="img-fluid w-100" alt="3D-printed cranial model" />
+														<h5>Cranial Model</h5>
 													</div>
 												</div>
 												<div className="col-sm-3">
@@ -391,34 +394,38 @@ export default function Home() {
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
+														<img src="images/main/service/3d-surgical-models/all/Liver Model.jpg" class="img-fluid w-100" alt="3D-printed liver model" />
+														<h5>Liver Model</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="images/main/service/3d-surgical-models/all/Mandible Model.jpg" class="img-fluid w-100" alt="3D-printed mandible model" />
+														<h5>Mandible Model</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="images/main/service/3d-surgical-models/all/Lung.jpg" class="img-fluid w-100" alt="3D-printed lung anatomy model" />
+														<h5>Lung Anatomy Model </h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="images/main/service/3d-surgical-models/all/Pelvic tumor model.jpg" class="img-fluid w-100" alt="3D-printed Pelvic tumor model" />
+														<h5>Pelvic tumor model</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
 														<img src="images/main/service/3d-surgical-models/all/anatomical-spine-model.jpg" class="img-fluid w-100" alt="3D-printed anatomical spine model" />
 														<h5>Anatomical Spine Model</h5>
 													</div>
 												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/neck-anatomy-model.jpg" class="img-fluid w-100" alt="3D-printed neck anatomy model " />
-														<h5>Neck Anatomy Model</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/pelvis-3d-model.jpg" class="img-fluid w-100" alt="3D-printed pelvis model" />
-														<h5>Pelvis 3D Model</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="images/main/service/3d-surgical-models/all/scapula-3d-model.jpg" class="img-fluid w-100" alt="3D-printed scapula model" />
-														<h5>Scapula 3D Model</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="/images/main/service/3d-surgical-models/all/3D-Model-of-Knee-Joint.jpg" class="img-fluid w-100" alt="3D-printed model of knee joint" />
-														<h5>3D Model of Knee Joint</h5>
-													</div>
-												</div>
+
+
+
+
 
 											</div>
 										</div>
@@ -430,59 +437,6 @@ export default function Home() {
 					</div>
 				</section>
 
-				{/* <section className="mb-30">
-					<div class="container pbmit-bg-color-white borderradius">
-						<div class="about-three-bg pt-30 pb-30">
-							<div class="row g-0 align-items-center">
-								<div class="col-md-12 col-xl-6">
-									<div class="video-box pt-20 pb-20 pl-30 pr-60">
-										<img src="images/main/service/how-our-3D.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
-									</div>
-								</div>
-								<div class="col-md-12 col-xl-6">
-									<div class="about-three-content">
-										<div class="pbmit-heading-subheading animation-style2 mb-10">
-											<h2 class="pbmit-title">How Our 3D Printed Models Make a Difference? </h2>
-											<ul class="list-group ajrt">
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Clinically Accurate
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Realistic mechanical & anatomical properties
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Made with advanced 3D printing technology
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Surgeon-Friendly Utility
-												</li>
-												<li class="list-group-item">
-													<span class="pbmit-icon-list-icon">
-														<i aria-hidden="true" class="pbmit-base-icon-checked"></i>
-													</span>
-													Reliable for MedTech validation and R&D use
-												</li>
-											</ul>
-										</div>
-
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</section> */}
 
 				{/* ================= FAQ ================= */}
 				<section className="section-lg pt-50 pb-50 pbmit-bg-color-light">

@@ -257,7 +257,7 @@ export default function Home() {
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/simple-workflow.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+										<img src="/images/main/service/VSP.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -372,7 +372,7 @@ export default function Home() {
 
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/simple-workflow.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+										<img src="/images/main/service/Why-Virtual-Surgery-Planning-Matters.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
 									</div>
 								</div>
 							</div>
@@ -386,7 +386,7 @@ export default function Home() {
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/simple-workflow.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
+										<img src="/images/main/service/Benefits-of-Virtual Surgical-Planning.jpg" class="img-fluid w-100 imgreduis20" alt="Brain Anatomy Model" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -489,29 +489,46 @@ export default function Home() {
 														</p>
 													</div>
 												</div>
-
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="3D virtual surgical planning of osteotomy cut on long bone" />
-														<h5>Osteotomies</h5>
-													</div>
-												</div>
-												<div className="col-sm-3">
+												<div className="col-sm-4">
 													<div class="innerbox">
 														<img src="/images/main/service/vsp/Custom fibula flap planning.jpg" class="img-fluid w-100" alt="Virtual surgical planning of custom fibula flap in 3D " />
 														<h5>Custom fibula flap planning</h5>
 													</div>
 												</div>
-												<div className="col-sm-3">
+												<div className="col-sm-4">
 													<div class="innerbox">
 														<img src="/images/main/service/vsp/Alignment corrections.jpg" class="img-fluid w-100" alt="Virtual surgical planning for spinal deformity alignment correction " />
 														<h5>Alignment corrections</h5>
 													</div>
 												</div>
-												<div className="col-sm-3">
+												<div className="col-sm-4">
 													<div class="innerbox">
 														<img src="/images/main/service/vsp/Osteotomies.jpg" class="img-fluid w-100" alt="Virtual surgical planning for bone tumor resection and reconstruction" />
 														<h5>Tumor Reconstruction</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/vsp/Cranial-VSP.jpg" class="img-fluid w-100" alt="Cranial VSP" />
+														<h5>Cranial VSP</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/vsp/Pelvic-VSP.jpg" class="img-fluid w-100" alt="Pelvic VSP" />
+														<h5>Pelvic VSP</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/vsp/Ulna-VSP.jpg" class="img-fluid w-100" alt="Ulna VSP" />
+														<h5>Ulna VSP</h5>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/vsp/Renal-resections.jpg" class="img-fluid w-100" alt="Renal resections VSP" />
+														<h5>Renal Resections VSP</h5>
 													</div>
 												</div>
 											</div>
@@ -551,6 +568,12 @@ export default function Home() {
 													<div class="innerbox">
 														<img src="/images/main/service/vsp/Facial trauma.jpg" class="img-fluid w-100" alt="Virtual surgical planning for facial trauma with 3D skull and fixation plates" />
 														<h5>Facial trauma</h5>
+													</div>
+												</div>
+												<div className="col-sm-4">
+													<div class="innerbox">
+														<img src="/images/main/service/vsp/Oral-maxillofacial-VSP.jpg" class="img-fluid w-100" alt="Oral Maxillofacial VSP" />
+														<h5>Oral Maxillofacial VSP</h5>
 													</div>
 												</div>
 

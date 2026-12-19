@@ -286,7 +286,7 @@ export default function Home() {
 							<div class="row g-0 align-items-center">
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box patient-specific-video-box">
-										<img src="images/main/service/What-Are-Patient.jpg" class="img-fluid w-100 imgreduis20"
+										<img src="images/main/service/What-are-Patient-Specific-Implants.png" class="img-fluid w-100 imgreduis20"
 											alt="3D-printed patient-specific implant designed from patient CT scan data" />
 									</div>
 								</div>
@@ -477,42 +477,65 @@ export default function Home() {
 													</div>
 												</div>
 
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/Pelvic-Implant.jpg" class="img-fluid w-100"
-															alt="Patient-specific 3D-printed pelvic implant" />
-														<h3 class="fs-6">Pelvis Implant</h3>
-													</div>
-												</div>
+
 												<div className="col-sm-3">
 													<div class="innerbox">
 														<img src="/images/main/service/patient-specific-implants/cranial-implant.jpg" class="img-fluid w-100"
-															alt="Custom cranial implant for skull reconstruction" />
+															alt="Cranial implant" />
 														<h3 class="fs-6">Cranial implant </h3>
 													</div>
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/3D-joint-replacement-Implants.jpg" class="img-fluid w-100"
-															alt="Custom 3D-printed talus implant for ankle joint replacement" />
-														<h3 class="fs-6">Custom Talus Implant</h3>
+														<img src="/images/main/service/patient-specific-implants/Mandible-Implant.jpg" class="img-fluid w-100"
+															alt="Mandible Implant (Unilateral or Bilateral" />
+														<h3 class="fs-6">Mandible Implant (Unilateral or Bilateral)</h3>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Subperiosteal-Implant.jpg" class="img-fluid w-100"
+															alt="Subperiosteal Implan" />
+														<h3 class="fs-6">Subperiosteal Implant</h3>
+													</div>
+												</div>
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Femur-Plate.jpg" class="img-fluid w-100"
+															alt="Femur Plate" />
+														<h3 class="fs-6">Femur Plate</h3>
 													</div>
 												</div>
 
 
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="images/main/service/patient-specific-implants/BSSO.jpg" class="img-fluid w-100" alt="Patient-specific SSO / BSSO implant for jaw surgery" />
-														<h3 class="fs-6">SSO / BSSO implant</h3>
-													</div>
-												</div>
-												<div className="col-sm-3">
-													<div class="innerbox">
-														<img src="/images/main/service/patient-specific-implants/Spinal-Cage.jpg" class="img-fluid w-100" alt="3D-printed patient-specific spinal cage implant" />
+														<img src="/images/main/service/patient-specific-implants/Spinal-Cage.jpg" class="img-fluid w-100" alt="spinal cage" />
 														<h3 class="fs-6">Spinal Cage</h3>
 													</div>
 												</div>
 
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Scapula-Implant.jpg" class="img-fluid w-100" alt="Scapula Implant " />
+														<h3 class="fs-6">Scapula Implant </h3>
+													</div>
+												</div>
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Finger-Implant.jpg" class="img-fluid w-100" alt="Finger Implant" />
+														<h3 class="fs-6">Finger Implant</h3>
+													</div>
+												</div>
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Pelvic-Implant.jpg" class="img-fluid w-100"
+															alt="Patient-specific 3D-printed pelvis implant" />
+														<h3 class="fs-6">Pelvis Implant</h3>
+													</div>
+												</div>
 
 												<div className="col-sm-3">
 													<div class="innerbox">
@@ -521,6 +544,22 @@ export default function Home() {
 													</div>
 												</div>
 
+
+												<div className="col-sm-3">
+													<div class="innerbox">
+														<img src="/images/main/service/patient-specific-implants/Talus-Implant.jpg" class="img-fluid w-100"
+															alt="Custom 3D-printed talus implant for ankle joint replacement" />
+														<h3 class="fs-6">Custom Talus Implant</h3>
+													</div>
+												</div>
+
+
+												{/* <div className="col-sm-3">
+													<div class="innerbox">
+														<img src="images/main/service/patient-specific-implants/BSSO.jpg" class="img-fluid w-100" alt="Patient-specific SSO / BSSO implant for jaw surgery" />
+														<h3 class="fs-6">SSO / BSSO implant</h3>
+													</div>
+												</div>
 
 
 												<div className="col-sm-3">
@@ -535,7 +574,7 @@ export default function Home() {
 														<img src="/images/main/service/patient-specific-implants/patient-specific-dental-implant.jpg" class="img-fluid w-100" alt="Patient-specific dental implant designed from CT data" />
 														<h3 class="fs-6">Patient-specific dental implant</h3>
 													</div>
-												</div>
+												</div> */}
 
 											</div>
 										</div>

@@ -302,7 +302,7 @@ export default function Home() {
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/Specific-Surgical-Guide.webp" class="img-fluid w-100 imgreduis20" alt="Patient-specific 3D-printed surgical guide" />
+										<img src="/images/main/service/custom-3d-printed-surgical-guides/Specific-Surgical-Guide.jpg" class="img-fluid w-100 imgreduis20" alt="Patient-specific 3D-printed surgical guide" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -345,7 +345,7 @@ export default function Home() {
 								</div>
 								<div class="col-md-12 col-xl-6">
 									<div class="video-box pr-30">
-										<img src="/images/main/service/Common-Clinical-Applications.webp" class="img-fluid w-100 imgreduis20" alt="Clinical applications of custom 3D-printed surgical guides" />
+										<img src="/images/main/service/custom-3d-printed-surgical-guides/Common-Clinical-Applications.jpg" class="img-fluid w-100 imgreduis20" alt="Clinical applications of custom 3D-printed surgical guides" />
 									</div>
 								</div>
 								<div class="col-md-12 col-xl-6">
@@ -413,8 +413,14 @@ export default function Home() {
 												</div>
 												<div className="col">
 													<div class="innerbox">
-														<img src="/images/main/service/custom-3d-printed-surgical-guides/Tumor resection guide.jpg" class="img-fluid w-100" alt="Tumor resection guide" />
-														<h5>Tumor resection guides </h5>
+														<img src="/images/main/service/custom-3d-printed-surgical-guides/Leefort-with-bilateral-BSSO.jpg" class="img-fluid w-100" alt="Leefort 1 with bilateral BSSO" />
+														<h5>Leefort 1 with bilateral BSSO</h5>
+													</div>
+												</div>
+												<div className="col">
+													<div class="innerbox">
+														<img src="/images/main/service/custom-3d-printed-surgical-guides/Bilateral-BSSO.jpg" class="img-fluid w-100" alt="Bilateral BSSO guides" />
+														<h5>Bilateral BSSO guides </h5>
 													</div>
 												</div>
 
