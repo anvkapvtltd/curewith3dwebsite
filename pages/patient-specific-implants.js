@@ -4,6 +4,7 @@ import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { TypeAnimation } from 'react-type-animation';
 import DigitalWorkflow from "../components/DigitalWorkflow";
+import Link from "next/link"
 
 
 export default function Home() {
@@ -256,7 +257,9 @@ export default function Home() {
 										You want every procedure to feel well-planned, accurate, and predictable. With patient-specific implants, you move closer to that level of precision. At CureWith3D, you get implants that are engineered to fit your patient’s exact anatomy, without any compromise. Every curve, angle, and contour is crafted based on high-resolution CT/MRI data, giving you an implant that feels as natural as the body it supports. Using advanced medical imaging combined with next-gen 3D printing, we design and manufacture customized surgical implants that elevate your workflow. You gain improved alignment, better intraoperative clarity, and a smoother surgical process, helping you operate with confidence from incision to closure. From 3D dental implants and spine reconstruction systems, our implant solutions are designed to meet the most complex clinical demands, with confidence and clarity.
 									</p> */}
 									<p class="pbmit-text">
-										At Curewith3D, we design and manufacture patient-specific implants (PSIs) that match each individual's exact anatomy. Using advanced 3D printing, virtual surgical planning, and additive manufacturing technologies, our customized implants reduce surgery time, enhance surgical precision, and improve clinical outcomes.
+										At Curewith3D, we design and manufacture patient-specific implants (PSIs) that match each individual's exact anatomy. Using advanced 3D printing,
+										<Link href="/virtual-surgical-planning" className="text-decoration-underline text-white"> virtual surgical planning</Link> ,
+										and additive manufacturing technologies, our customized implants reduce surgery time, enhance surgical precision, and improve clinical outcomes.
 									</p>
 
 									<h2 className="cx-sub-heading whitecc">What You Gain with CureWith3D Implants:</h2>

@@ -4,6 +4,7 @@ import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { TypeAnimation } from 'react-type-animation';
 import DigitalWorkflow from "../components/DigitalWorkflow";
+import Link from "next/link";
 
 
 export default function Home() {
@@ -272,7 +273,7 @@ export default function Home() {
 										<h2 class="small-title">Patient-Specific Surgical Guides</h2>
 									</div>
 									<p class="pbmit-text">
-										At Curewith3D, we design and manufacture patient-specific surgical guides that transform preoperative surgery planning into intraoperative precision. Our patient-specific guides assist surgeons in performing complex procedures with greater accuracy, shorter operating time, and improved predictability.
+										At Curewith3D, we design and manufacture patient-specific surgical guides that transform <Link href="/virtual-surgical-planning" className="text-decoration-underline text-white">preoperative surgery planning into intraoperative precision </Link>. Our patient-specific guides assist surgeons in performing complex procedures with greater accuracy, shorter operating time, and improved predictability.
 									</p>
 
 									<h3 className="cx-sub-heading whitecc">Key Advantages of Our Patient-Specific Surgical Guides:</h3>

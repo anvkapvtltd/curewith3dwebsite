@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 const workflowSteps = [
@@ -136,7 +137,7 @@ export default function DigitalWorkflow() {
                       </h3>
                     </div>
                     <div class="pbmit-content-wrapper">
-                      <div class="pbmit-heading-desc">Using advanced CAD software, used for medical application, we design patient-specific guides and implant for precise osteotomy and mimic natural anatomy.</div>
+                      <div class="pbmit-heading-desc">Using advanced CAD software, used for medical application, we design <Link href="/custom-3d-printed-surgical-guides" className=" text-blue">patient-specific guides</Link> and implant for precise osteotomy and mimic natural anatomy.</div>
                     </div>
                   </div>
                 </div>

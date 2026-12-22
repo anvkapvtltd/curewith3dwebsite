@@ -8,6 +8,7 @@ import CountUp, { useCountUp } from 'react-countup';
 import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import { TypeAnimation } from 'react-type-animation';
 import DigitalWorkflow from "../components/DigitalWorkflow";
+import Link from "next/link";
 
 
 export default function Home() {
@@ -264,7 +265,7 @@ export default function Home() {
 									<div class="about-three-content">
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
 											<h2>What is Virtual Surgery Planning?</h2>
-											<p>Virtual surgery planning (VSP) is a digital preoperative process that uses CT scan data to create a 3D anatomical model of the patient. Using VSP, surgeons can simulate osteotomies, resections, implant positioning, and reconstructions.</p>
+											<p>Virtual surgery planning (VSP) is a digital preoperative process that uses CT scan data to <Link href="/3d-surgical-models" className="text-decoration-underline text-">create a 3D anatomical model of the patient</Link>. Using VSP, surgeons can simulate osteotomies, resections, implant positioning, and reconstructions.</p>
 											<p>Instead of relying solely on intraoperative adjustments, you gain</p>
 											<h3 class="pbmit-title">What VSP Enables:</h3>
 											<ul class="list-group ajrt">
