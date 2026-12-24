@@ -7,6 +7,7 @@ import Marquee from "react-fast-marquee";
 import CountUp, { useCountUp } from 'react-countup';
 import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import { TypeAnimation } from 'react-type-animation';
+import Link from "next/link";
 
 
 export default function Home() {
@@ -257,7 +258,7 @@ export default function Home() {
 										At Curewith3D, our 3D surgical models transform complex anatomical data into highly detailed, patient-specific physical replicas. These models bridge the gap between digital imaging and real-world surgical execution, through which surgeons plan, rehearse, and refine procedures with confidence.
 									</p>
 									<p class="pbmit-text">
-										Using advanced imaging segmentation and precision manufacturing technologies, we create realistic, high-accuracy models that support surgical planning, medical education, patient communication, and simulation training.
+										Using advanced imaging segmentation and precision manufacturing technologies, we create realistic, high-accuracy models that support <Link href="/virtual-surgical-planning" class='text-decoration-underline text-white'>surgical planning</Link>, <Link href="/blog/3d-printed-anatomical-models-helping-students-professionals" class='text-decoration-underline text-white'>medical education</Link>, patient communication, and simulation training.
 									</p>
 								</div>
 							</div>
@@ -277,8 +278,8 @@ export default function Home() {
 										<div class="pbmit-heading-subheading animation-style2 mb-10">
 
 											<h2 class="pbmit-title">What are 3D Anatomical Models?</h2>
-											<p className="cx-body-text">3D anatomical models are physical representations of anatomical structures created from CT or MRI scan data. Unlike generic educational replicas, our models are patient-specific and anatomically accurate. </p>
-											<p className="cx-body-text">These models merge the precision of radiology with the realism of physical structures, making them an essential tool for surgeons, educators, and medical device innovators. Whether you are planning a surgery, conducting medical training, or designing implants, our models bring true-to-life texture, dimension, and orientation to the table. </p>
+											<p className="cx-body-text"> <Link href="/blog/a-look-into-the-technology-and-expertise-driving-3d-printed-anatomical-models" class='text-decoration-underline text-blue'>3D anatomical models</Link> are physical representations of anatomical structures created from CT or MRI scan data. Unlike generic educational replicas, our models are patient-specific and anatomically accurate. </p>
+											<p className="cx-body-text">These models merge the precision of radiology with the realism of physical structures, making them an essential tool for surgeons, educators, and medical device innovators. Whether you are planning a surgery, conducting medical training, or <Link href="/patient-specific-implants" class='text-decoration-underline text-blue'>designing implants</Link>, our models bring true-to-life texture, dimension, and orientation to the table. </p>
 										</div>
 
 									</div>
@@ -369,7 +370,7 @@ export default function Home() {
 												</div>
 												<div className="col-sm-3">
 													<div class="innerbox">
-														<img src="/images/main/service/3d-surgical-models/all/3D-Model-of-Knee-Joint.jpg" class="img-fluid w-100" alt="3D-printed model of knee joint" />
+														<img src="/images/main/service/3d-surgical-models/all/3d-model-of-knee-joint.jpg" class="img-fluid w-100" alt="3D-printed model of knee joint" />
 														<h5>3D Model of Knee Joint</h5>
 													</div>
 												</div>

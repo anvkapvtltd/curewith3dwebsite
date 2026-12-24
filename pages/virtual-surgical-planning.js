@@ -573,7 +573,7 @@ export default function Home() {
 												</div>
 												<div className="col-sm-4">
 													<div class="innerbox">
-														<img src="/images/main/service/vsp/Oral-maxillofacial-VSP.jpg" class="img-fluid w-100" alt="Oral Maxillofacial VSP" />
+														<img src="/images/main/service/vsp/Oral-Maxillofacial-VSP.jpg" class="img-fluid w-100" alt="Oral Maxillofacial VSP" />
 														<h5>Oral Maxillofacial VSP</h5>
 													</div>
 												</div>
